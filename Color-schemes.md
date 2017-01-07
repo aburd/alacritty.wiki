@@ -68,7 +68,7 @@
 
 ## [Solarized dark](http://ethanschoonover.com/solarized)
 
-    Colors (Solarized Dark)
+    # Colors (Solarized Dark)
     colors:
       # Default colors
       primary:
