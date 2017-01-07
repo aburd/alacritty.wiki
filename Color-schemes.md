@@ -1,0 +1,155 @@
+# Color schemes
+
+## [Gruvbox](https://github.com/morhetz/gruvbox)
+
+    # Colors (Gruvbox light)
+    colors:
+      # Default colors
+      primary:
+        # hard contrast: background = '0xf9f5d7'
+        background: '0xfbf1c7'
+        # soft contrast: background = '0xf2e5bc'
+        foreground: '0x3c3836'
+
+      # Normal colors
+      normal:
+        black:   '0xfbf1c7'
+        red:     '0xcc241d'
+        green:   '0x98971a'
+        yellow:  '0xd79921'
+        blue:    '0x458588'
+        magenta: '0xb16286'
+        cyan:    '0x689d6a'
+        white:   '0x7c6f64'
+
+      # Bright colors
+      bright:
+        black:   '0x928374'
+        red:     '0x9d0006'
+        green:   '0x79740e'
+        yellow:  '0xb57614'
+        blue:    '0x076678'
+        magenta: '0x8f3f71'
+        cyan:    '0x427b58'
+        white:   '0x3c3836'
+
+ .
+
+    # Colors (Gruvbox dark)
+    colors:
+      # Default colors
+      primary:
+        # hard contrast: background = '0x1d2021'
+        background: '0x282828'
+        # soft contrast: background = '0x32302f'
+        foreground: '0xebdbb2'
+
+      # Normal colors
+      normal:
+        black:   '0x282828'
+        red:     '0xcc241d'
+        green:   '0x98971a'
+        yellow:  '0xd79921'
+        blue:    '0x458588'
+        magenta: '0xb16286'
+        cyan:    '0x689d6a'
+        white:   '0xa89984'
+
+      # Bright colors
+      bright:
+        black:   '0x928374'
+        red:     '0xfb4934'
+        green:   '0xb8bb26'
+        yellow:  '0xfabd2f'
+        blue:    '0x83a598'
+        magenta: '0xd3869b'
+        cyan:    '0x8ec07c'
+        white:   '0xebdbb2'
+
+## [Solarized](http://ethanschoonover.com/solarized)
+
+    Colors (Solarized Dark)
+    colors:
+      # Default colors
+      primary:
+        background: '0x002b36'
+        foreground: '0x839496'
+
+      # Normal colors
+      normal:
+        black:   '0x073642'
+        red:     '0xdc322f'
+        green:   '0x859900'
+        yellow:  '0xb58900'
+        blue:    '0x268bd2'
+        magenta: '0xd33682'
+        cyan:    '0x2aa198'
+        white:   '0xeee8d5'
+
+      # Bright colors
+      bright:
+        black:   '0x002b36'
+        red:     '0xcb4b16'
+        green:   '0x586e75'
+        yellow:  '0x657b83'
+        blue:    '0x839496'
+        magenta: '0x6c71c4'
+        cyan:    '0x93a1a1'
+        white:   '0xfdf6e3'
+
+## Terminal.app
+
+    # Colors (Terminal.app)
+    colors:
+      # Normal colors
+      normal:
+        black:   '0x000000'
+        red:     '0x990000'
+        green:   '0x00a600'
+        yellow:  '0x999900'
+        blue:    '0x0000b2'
+        magenta: '0xb200b2'
+        cyan:    '0x00a6b2'
+        white:   '0xbfbfbf'
+
+      # Bright colors
+      bright:
+        black:   '0x666666'
+        red:     '0xe50000'
+        green:   '0x00d900'
+        yellow:  '0xe5e500'
+        blue:    '0x0000ff'
+        magenta: '0xe500e5'
+        cyan:    '0x00e5e5'
+        white:   '0xe5e5e5'
+
+## [Tomorrow Night Bright](https://github.com/ChrisKempson/Tomorrow-Theme)
+
+    # Colors (Tomorrow Night Bright)
+    colors:
+      # Default colors
+      primary:
+        background: '0x000000'
+        foreground: '0xeaeaea'
+
+      # Normal colors
+      normal:
+        black:   '0x000000'
+        red:     '0xd54e53'
+        green:   '0xb9ca4a'
+        yellow:  '0xe6c547'
+        blue:    '0x7aa6da'
+        magenta: '0xc397d8'
+        cyan:    '0x70c0ba'
+        white:   '0x424242'
+
+      # Bright colors
+      bright:
+        black:   '0x666666'
+        red:     '0xff3334'
+        green:   '0x9ec400'
+        yellow:  '0xe7c547'
+        blue:    '0x7aa6da'
+        magenta: '0xb77ee0'
+        cyan:    '0x54ced6'
+        white:   '0x2a2a2a'
