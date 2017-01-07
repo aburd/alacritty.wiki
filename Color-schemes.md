@@ -66,7 +66,7 @@
         cyan:    '0x8ec07c'
         white:   '0xebdbb2'
 
-## [Solarized](http://ethanschoonover.com/solarized)
+## [Solarized dark](http://ethanschoonover.com/solarized)
 
     Colors (Solarized Dark)
     colors:
