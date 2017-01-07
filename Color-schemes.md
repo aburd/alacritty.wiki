@@ -98,9 +98,13 @@
         white:   '0xfdf6e3'
 
 ## Terminal.app
-
     # Colors (Terminal.app)
     colors:
+      # Default colors
+      primary:
+        background: '0x000000'
+        foreground: '0xb6b6b6'
+
       # Normal colors
       normal:
         black:   '0x000000'
