@@ -1,6 +1,6 @@
 If you'd like to have a nice MacOS application bundle, this worked best for me:
 
-`sh
+```bash
 mkdir -p /Applications/Alacritty.app/Contents/MacOS
 cp target/release/alacritty /Applications/Alacritty.app/Contents/MacOS
 cat > /Applications/Alacritty.app/Contents/MacOS/Info.plist <<INFO_PLIST
