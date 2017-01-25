@@ -69,7 +69,7 @@ colors:
     white:   '0xebdbb2'
 ```
 
-## [Solarized dark](http://ethanschoonover.com/solarized)
+## [Solarized](http://ethanschoonover.com/solarized)
 
 ```yaml
 # Colors (Solarized Dark)
@@ -100,6 +100,35 @@ colors:
     magenta: '0x6c71c4'
     cyan:    '0x93a1a1'
     white:   '0xfdf6e3'
+```
+
+```yaml
+# Colors (Solarized Light)
+colors:
+  # Default Colors
+  primary:
+    background: '0xffffd7'
+    foreground: '0x626262'
+  # Normal colors
+  normal:
+    black:   '0x262626'
+    red:     '0xd70000'
+    green:   '0x5f8700'
+    yellow:  '0xaf8700'
+    blue:    '0x0087ff'
+    magenta: '0xaf005f'
+    cyan:    '0x00afaf'
+    white:   '0xe4e4e4'
+  # Bright colors
+  bright:
+    black:   '0x1c1c1c'
+    red:     '0xd75f00'
+    green:   '0x585858'
+    yellow:  '0x626262'
+    blue:    '0x808080'
+    magenta: '0x5f5faf'
+    cyan:    '0x8a8a8a'
+    white:   '0xffffd7'
 ```
 
 ## Terminal.app
