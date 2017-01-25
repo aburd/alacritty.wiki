@@ -68,6 +68,64 @@ colors:
     cyan:    '0x8ec07c'
     white:   '0xebdbb2'
 ```
+## [Pencil](https://github.com/mattly/iterm-colors-pencil)
+
+```yaml
+# Colors (Pencil Light)
+colors:
+ # Default Colors
+ primary:
+   background: '0xf1f1f1'
+   foreground: '0x424242'
+ # Normal colors
+ normal:
+   black:   '0x212121'
+   red:     '0xc30771'
+   green:   '0x10A778'
+   yellow:  '0xA89C14'
+   blue:    '0x008EC4'
+   magenta: '0x523C79'
+   cyan:    '0x20A5BA'
+   white:   '0xf1f1f1'
+ # Bright colors
+ bright:
+   black:   '0x212121'
+   red:     '0xfb007a'
+   green:   '0x5FD7AF'
+   yellow:  '0xF3E430'
+   blue:    '0x20BBFC'
+   magenta: '0x6855DE'
+   cyan:    '0x4FB8CC'
+   white:   '0xf1f1f1'
+```
+```yaml
+# Colors (Pencil Dark)
+colors:
+ # Default Colors
+ primary:
+   background: '0x212121'
+   foreground: '0xf1f1f1'
+ # Normal colors
+ normal:
+   black:   '0x212121'
+   red:     '0xc30771'
+   green:   '0x10A778'
+   yellow:  '0xA89C14'
+   blue:    '0x008EC4'
+   magenta: '0x523C79'
+   cyan:    '0x20A5BA'
+   white:   '0xf1f1f1'
+ # Bright colors
+ bright:
+   black:   '0x212121'
+   red:     '0xfb007a'
+   green:   '0x5FD7AF'
+   yellow:  '0xF3E430'
+   blue:    '0x20BBFC'
+   magenta: '0x6855DE'
+   cyan:    '0x4FB8CC'
+   white:   '0xf1f1f1'
+```
 
 ## [Solarized](http://ethanschoonover.com/solarized)
 
