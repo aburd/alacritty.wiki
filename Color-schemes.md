@@ -86,7 +86,7 @@ colors:
    blue:    '0x008EC4'
    magenta: '0x523C79'
    cyan:    '0x20A5BA'
-   white:   '0xf1f1f1'
+   white:   '0xe0e0e0'
  # Bright colors
  bright:
    black:   '0x212121'
@@ -114,7 +114,7 @@ colors:
    blue:    '0x008EC4'
    magenta: '0x523C79'
    cyan:    '0x20A5BA'
-   white:   '0xf1f1f1'
+   white:   '0xe0e0e0'
  # Bright colors
  bright:
    black:   '0x212121'
