@@ -81,24 +81,23 @@ colors:
  normal:
    black:   '0x212121'
    red:     '0xc30771'
-   green:   '0x10A778'
-   yellow:  '0xA89C14'
-   blue:    '0x008EC4'
-   magenta: '0x523C79'
-   cyan:    '0x20A5BA'
+   green:   '0x10a778'
+   yellow:  '0xa89c14'
+   blue:    '0x008ec4'
+   magenta: '0x523c79'
+   cyan:    '0x20a5ba'
    white:   '0xe0e0e0'
  # Bright colors
  bright:
    black:   '0x212121'
    red:     '0xfb007a'
-   green:   '0x5FD7AF'
-   yellow:  '0xF3E430'
-   blue:    '0x20BBFC'
-   magenta: '0x6855DE'
-   cyan:    '0x4FB8CC'
+   green:   '0x5fd7af'
+   yellow:  '0xf3e430'
+   blue:    '0x20bbfc'
+   magenta: '0x6855de'
+   cyan:    '0x4fb8cc'
    white:   '0xf1f1f1'
 ```
-```yaml
 # Colors (Pencil Dark)
 colors:
  # Default Colors
@@ -109,22 +108,22 @@ colors:
  normal:
    black:   '0x212121'
    red:     '0xc30771'
-   green:   '0x10A778'
-   yellow:  '0xA89C14'
-   blue:    '0x008EC4'
-   magenta: '0x523C79'
-   cyan:    '0x20A5BA'
+   green:   '0x10a778'
+   yellow:  '0xa89c14'
+   blue:    '0x008ec4'
+   magenta: '0x523c79'
+   cyan:    '0x20a5ba'
    white:   '0xe0e0e0'
  # Bright colors
  bright:
    black:   '0x212121'
    red:     '0xfb007a'
-   green:   '0x5FD7AF'
-   yellow:  '0xF3E430'
-   blue:    '0x20BBFC'
-   magenta: '0x6855DE'
-   cyan:    '0x4FB8CC'
-   white:   '0xf1f1f1'
+   green:   '0x5fd7af'
+   yellow:  '0xf3e430'
+   blue:    '0x20bbfc'
+   magenta: '0x6855de'
+   cyan:    '0x4fb8cc'
+   white:   '0xf1f1f1'  
 ```
 
 ## [Solarized](http://ethanschoonover.com/solarized)
