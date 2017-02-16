@@ -98,6 +98,7 @@ colors:
    cyan:    '0x4fb8cc'
    white:   '0xf1f1f1'
 ```
+```yaml
 # Colors (Pencil Dark)
 colors:
  # Default Colors
@@ -123,7 +124,7 @@ colors:
    blue:    '0x20bbfc'
    magenta: '0x6855de'
    cyan:    '0x4fb8cc'
-   white:   '0xf1f1f1'  
+   white:   '0xf1f1f1'
 ```
 
 ## [Solarized](http://ethanschoonover.com/solarized)
