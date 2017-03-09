@@ -360,9 +360,11 @@ colors:
   primary:
     background: '0x181818'
     foreground: '0xd8d8d8'
+
+  # Colors the cursor will use if `custom_cursor_colors` is true
   cursor:
-    background: '0xd8d8d8'
-    foreground: '0xd8d8d8'
+    text: '0xd8d8d8'
+    cursor: '0xd8d8d8'
 
   # Normal colors
   normal:
