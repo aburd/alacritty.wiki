@@ -165,7 +165,7 @@ colors:
 colors:
   # Default Colors
   primary:
-    background: '0xffffd7'
+    background: '0xfdf6e3'
     foreground: '0x626262'
   # Normal colors
   normal:
