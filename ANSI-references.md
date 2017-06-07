@@ -4,3 +4,4 @@ Welcome to the alacritty wiki!
 * The Xterm source (considered a de-facto standard when it comes to escape sequences): https://github.com/joejulian/xterm
 * Xterm control sequences: https://www.xfree86.org/4.8.0/ctlseqs.html
 * The TTY demystified - background information on TTYs: http://www.linusakesson.net/programming/tty/
+* XTerm testing resources: https://systemundertest.org/xterm/
