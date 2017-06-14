@@ -6,3 +6,4 @@ Welcome to the alacritty wiki!
 * The TTY demystified - background information on TTYs: http://www.linusakesson.net/programming/tty/
 * XTerm testing resources: https://systemundertest.org/xterm/
 * ISO 2022 (describes some obscure character-encoding related escape sequences): https://en.wikipedia.org/wiki/ISO/IEC_2022
+* 256-color escape sequences: http://misc.flogisoft.com/bash/tip_colors_and_formatting
