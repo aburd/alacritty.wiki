@@ -530,39 +530,36 @@ colors:
      cyan:    '0x8FBCBB'
      white:   '0xECEFF4'
 ```
-## [Cobalt2](https://github.com/wesbos/Cobalt2-iterm)
+
+## One Dark
+
 ```yaml
-# Colors (Cobalt2)
+# Colors (One Dark)
 colors:
   # Default colors
   primary:
-    background: '0x122738'
-    foreground: '0xffffff'
-
-  # Colors the cursor will use if `custom_cursor_colors` is true
-  cursor:
-    text: '0xffffff'
-    cursor: '0xf0cc09'
+    background: '0x1e2127'
+    foreground: '0xabb2bf'
 
   # Normal colors
   normal:
-    black:   '0x000000'
-    red:     '0xff0000'
-    green:   '0x1dd03b'
-    yellow:  '0xedc809'
-    blue:    '0x5555ff'
-    magenta: '0xff55ff'
-    cyan:    '0x6ae3fa'
-    white:   '0xffffff'
+    black:   '0x1e2127'
+    red:     '0xe06c75'
+    green:   '0x98c379'
+    yellow:  '0xd19a66'
+    blue:    '0x61afef'
+    magenta: '0xc678dd'
+    cyan:    '0x56b6c2'
+    white:   '0xabb2bf'
 
   # Bright colors
   bright:
-    black:   '0x37de21'
-    red:     '0xffe50a'
-    green:   '0x1460d2'
-    yellow:  '0xff005d'
-    blue:    '0x00bbbb'
-    magenta: '0xbbbbbb'
-    cyan:    '0x555555'
-    white:   '0xf40e17'
+    black:   '0x5c6370'
+    red:     '0xe06c75'
+    green:   '0x98c379'
+    yellow:  '0xd19a66'
+    blue:    '0x61afef'
+    magenta: '0xc678dd'
+    cyan:    '0x56b6c2'
+    white:   '0xffffff'
 ```
