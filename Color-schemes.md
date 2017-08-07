@@ -130,12 +130,12 @@ colors:
 ## [Solarized](http://ethanschoonover.com/solarized)
 
 ```yaml
-# Colors (Solarized Dark)
+# Colors (Solarized Light)
 colors:
   # Default colors
   primary:
-    background: '0x002b36'
-    foreground: '0x839496'
+    background: '0xfdf6e3'
+    foreground: '0x586e75'
 
   # Normal colors
   normal:
@@ -159,14 +159,13 @@ colors:
     cyan:    '0x93a1a1'
     white:   '0xfdf6e3'
 ```
-
 ```yaml
-# Colors (Solarized Light)
+# Colors (Solarized Dark)
 colors:
   # Default colors
   primary:
-    background: '0xfdf6e3'
-    foreground: '0x586e75'
+    background: '0x002b36'
+    foreground: '0x839496'
 
   # Normal colors
   normal:
