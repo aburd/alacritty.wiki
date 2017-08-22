@@ -598,7 +598,7 @@ colors:
 
 ## [Dracula](https://draculatheme.com/)
 
-```
+```yaml
 # Colors (Dracula)
 colors:
   # Default colors
