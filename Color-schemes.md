@@ -628,3 +628,36 @@ colors:
     cyan:    '0x8be9fd'
     white:   '0xffffff'
 ```
+
+## [Wombat](https://github.com/djoyner/iTerm2-wombat)
+
+```yaml
+# Colors (Wombat)
+colors:
+  # Default colors
+  primary:
+    background: '0x1F1F1F'
+    foreground: '0xE5E1D8'
+
+  # Normal colors
+  normal:
+    black:   '0x000000'
+    red:     '0xF7786D'
+    green:   '0xBDE97C'
+    yellow:  '0xEFDFAC'
+    blue:    '0x6EBAF8'
+    magenta: '0xEF88FF'
+    cyan:    '0x90FDF8'
+    white:   '0xE5E1D8'
+
+  # Bright colors
+  bright:
+    black:   '0xB4B4B4'
+    red:     '0xF99F92'
+    green:   '0xE3F7A1'
+    yellow:  '0xF2E9BF'
+    blue:    '0xB3D2FF'
+    magenta: '0xE5BDFF'
+    cyan:    '0xC2FEFA'
+    white:   '0xFFFFFF'
+```
