@@ -697,7 +697,7 @@ colors:
 
 ## [Hybrid](https://github.com/w0ng/vim-hybrid)
 
-```
+```yaml
 # Colors (Hybrid)
 colors:
   # Default colors
