@@ -881,3 +881,40 @@ colors:
     cyan:    '0x5fb3b3'
     white:   '0xd8dee9'
 ```
+
+## [Oxide](https://github.com/dikiaap/dotfiles)
+
+```yaml
+# Colors (Oxide)
+colors:
+  # Default colors
+  primary:
+    background: '0x212121'
+    foreground: '0xC0C5CE'
+
+  cursor:
+    text: '0x212121'
+    cursor: '0xC0C5CE'
+
+  # Normal colors
+  normal:
+    black:   '0x212121'
+    red:     '0xE57373'
+    green:   '0xA6BC69'
+    yellow:  '0xFAC863'
+    blue:    '0x6699CC'
+    magenta: '0xC594C5'
+    cyan:    '0x5FB3B3'
+    white:   '0xC0C5CE'
+
+  # Bright colors
+  bright:
+    black:   '0x65737E'
+    red:     '0xE57373'
+    green:   '0xA6BC69'
+    yellow:  '0xFAC863'
+    blue:    '0x6699CC'
+    magenta: '0xC594C5'
+    cyan:    '0x5FB3B3'
+    white:   '0xD8DEE9'
+```
