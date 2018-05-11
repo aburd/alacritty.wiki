@@ -1,4 +1,4 @@
-For my international MacBook (US keyboard layout), I have bought a German Bluetooth Keyboard from Apple. Now the issue is, that every time I switch from/to Bluetooth Keyboard, the layout needs to change manually. Till now this was bearably. Just with installation of alacritty, this gets even more complicated, because some dead keys only work with key assignment in its config file.
+For my international MacBook (US keyboard layout), I have bought a German Bluetooth Keyboard from Apple. Now the issue is, that every time I switch from/to Bluetooth Keyboard, the layout needs to change manually. Till now this was bearable. Just with installation of alacritty, this gets even more complicated, because some dead keys only work with key assignment in its config file.
 
 Due to this I have come up with below solution. In order to make this work the keyboardSwitcher has to be installed using brew:
 ```
@@ -12,7 +12,7 @@ cd ~/.config/alacritty
 cp alacritty.yml alacritty-EurKEY.yml
 cp alacritty.yml alacritty-German.yml
 ```
-BTW: I use https://eurkey.steffen.bruentjen.eu instead of US layout.
+BTW: I use EurKEY (https://eurkey.steffen.bruentjen.eu) instead of US layout.
 
 The alacritty.yml will later be replaced by a symbolic link to the two different .yml files. In order to make this work, alacritty need live-config-reload enabled.
 
