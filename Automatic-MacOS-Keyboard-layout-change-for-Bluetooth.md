@@ -69,7 +69,7 @@ fi
 
 Finally install as launch agent by executing
 ```
-./keyboard.sh INSTALL
+./keyboard.sh
 ```
 and enjoy auto-comfort.
 
