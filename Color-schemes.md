@@ -537,12 +537,14 @@ colors:
 colors:
   # Default colors
   primary:
-    background: '0x1e2127'
+    background: '0x282c34'
     foreground: '0xabb2bf'
 
   # Normal colors
   normal:
-    black:   '0x1e2127'
+    # NOTE: Use '0x131613' for the `black` color is you'd like to see
+    # black text on the background.
+    black:   '0x282c34'
     red:     '0xe06c75'
     green:   '0x98c379'
     yellow:  '0xd19a66'
