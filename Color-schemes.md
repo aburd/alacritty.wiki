@@ -542,7 +542,7 @@ colors:
 
   # Normal colors
   normal:
-    # NOTE: Use '0x131613' for the `black` color is you'd like to see
+    # NOTE: Use '0x131613' for the `black` color if you'd like to see
     # black text on the background.
     black:   '0x282c34'
     red:     '0xe06c75'
