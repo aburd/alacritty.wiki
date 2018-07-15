@@ -957,3 +957,41 @@ colors:
     cyan:    '0x87ceeb'
     white:   '0xc1cdc1'
 ```
+
+## [Seoul256](https://github.com/junegunn/seoul256.vim)
+
+```yaml
+# Colors (Seoul256)
+colors:
+  # Default colors
+  primary:
+    background: '0x3a3a3a' #done
+    foreground: '0xd0d0d0' #done
+
+  # Colors the cursor will use if `custom_cursor_colors` is true
+  cursor:
+    text: '0x000000'
+    cursor: '0xffffff'
+
+  # Normal colors
+  normal:
+    black:   '0x4e4e4e' #done
+    red:     '0xd68787' #done
+    green:   '0x5f865f' #done
+    yellow:  '0xd8af5f' #done
+    blue:    '0x85add4' #done
+    magenta: '0xd7afaf' #done
+    cyan:    '0x87afaf' #done
+    white:   '0xd0d0d0' #done
+
+  # Bright colors
+  bright:
+    black:   '0x626262' #done
+    red:     '0xd75f87' #done
+    green:   '0x87af87' #done
+    yellow:  '0xffd787' #done
+    blue:    '0xadd4fb' #done
+    magenta: '0xffafaf' #done
+    cyan:    '0x87d7d7' #done
+    white:   '0xe4e4e4' #done
+```
