@@ -113,7 +113,7 @@ $ cargo build --release
 ```
 The resulting binary will be at `./target/release/alacritty`.
 
-You can also install the desktop file to get a desktop entry.
+You can then also install the desktop file to get a desktop entry.
 ```
 # cp target/release/alacritty /usr/local/bin # or anywhere else in $PATH
 # desktop-file-install alacritty.desktop
