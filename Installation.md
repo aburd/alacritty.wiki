@@ -97,6 +97,14 @@ $ git clone https://github.com/jwilm/alacritty.git
 $ cd alacritty
 ```
 
+#### Debian/Ubuntu
+
+On Debian-based systems it is possible to build a `deb` file and allow the package manager to maintain Alacritty.
+```
+cargo install cargo-deb
+cargo deb --install
+```
+
 #### Linux
 
 The application can be built with the following command. This might take a while, so be patient.
