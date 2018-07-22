@@ -7,3 +7,4 @@ Welcome to the alacritty wiki!
 * XTerm testing resources: https://systemundertest.org/xterm/
 * ISO 2022 (describes some obscure character-encoding related escape sequences): https://en.wikipedia.org/wiki/ISO/IEC_2022
 * 256-color escape sequences: http://misc.flogisoft.com/bash/tip_colors_and_formatting
+* ECMA - Control Functions for Coded Character Sets: http://www.ecma-international.org/publications/files/ECMA-ST/Ecma-048.pdf
