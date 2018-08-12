@@ -134,6 +134,10 @@ cargo install --git https://github.com/jwilm/alacritty
 ```
 This will install the binary in `~/.cargo/bin`, so you will need to add this directory to your path. You will still need to clone the repository if you want to access the manual page, completions or desktop file.
 
+## Auxillary Files
+
+When installing Alacritty through the system package manager or `cargo deb` these will be installed automatically, but they may improve your experience when performing a local installation.
+
 ### Manual page
 Installing the manual page requires the additional dependency `gzip`.
 ```
