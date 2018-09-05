@@ -28,9 +28,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 ```
 
 ## Italian
-
 ### Mac OS
-
 ```
   - { key: LBracket,    mods: Alt|Shift,      chars: "\x7B"              }
   - { key: RBracket,    mods: Alt|Shift,      chars: "\x7D"              }
@@ -43,9 +41,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 ```
 
 ## Spanish
-
 ### Mac OS
-
 ```
   - { key: Caret,    mods: Alt,     chars: "\x5C"                        }
   - { key: Key1,     mods: Alt,     chars: "|"                           }
@@ -56,4 +52,20 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: RBracket, mods: Alt,     chars: "\x5D"                        }
   - { key: Apostrophe,  mods: Alt,  chars: "\x7B"                        }
   - { key: Backslash,   mods: Alt,  chars: "\x7D"                        }
+```
+
+## Swiss German
+### Mac OS
+```
+  - { key: Key3,     mods: Alt,           chars: "\x23"                  }
+  - { key: Key5,     mods: Alt,           chars: "\x5b"                  }
+  - { key: Key6,     mods: Alt,           chars: "\x5d"                  }
+  - { key: Key7,     mods: Alt,           chars: "\x7c"                  }
+  - { key: Key7,     mods: Shift|Alt,     chars: "\x5c"                  }
+  - { key: Key8,     mods: Alt,           chars: "\x7b"                  }
+  - { key: Key9,     mods: Alt,           chars: "\x7d"                  }
+  - { key: Equals,                        chars: "\xb4"                  }
+  - { key: Equals,   mods: Shift,         chars: "\x60"                  }
+  - { key: N,        mods: Alt,           chars: "\u007E"                }
+  - { key: G,        mods: Alt,           chars: "\x40"                  }
 ```
