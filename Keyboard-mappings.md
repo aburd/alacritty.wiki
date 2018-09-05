@@ -1,0 +1,59 @@
+`alacritty`'s support for international keyboard layouts is currently a little wonky, causing mismatches between the key being pressed and the character that appears in the terminal. 
+
+Until a more permanent solution is implemented, this issue can be fixed by adding custom mappings to `alacritty`'s configuration file. This page aims to become a repository of mapping sets, one set for one specific layout/platform combination.
+
+The idea was originally discussed in the following issue: https://github.com/jwilm/alacritty/issues/1349 .
+
+## How to create a mapping
+
+1. Follow the installation guide to set up `alacritty`
+2. Run `alacritty` using `alacritty --print-events` (use `./target/release/osx/Alacritty.app/Contents/MacOS/alacritty` on Mac OS)
+
+At this point, Alacritty should log events pairs like this:
+
+```
+glutin event: WindowEvent { window_id: WindowId(Id(140237741461568)), event: KeyboardInput { device_id: DeviceId(DeviceId), input: KeyboardInput { scancode: 33, state: Pressed, virtual_keycode: Some(LBracket), modifiers: ModifiersState { shift: false, ctrl: false, alt: true, logo: false } } } }
+glutin event: WindowEvent { window_id: WindowId(Id(140237741461568)), event: ReceivedCharacter('[') }
+```
+
+We're interested in:
+
+- The value in between the brackets of `Some`, which is the one to use in the key property of the mapping
+- The boolean properties in `ModifiersState`, which indicate which modifiers to add in the mods property of the mapping (these can be concatenated using the `|` character)
+
+The hex value for the `chars` property can be looked up on ASCII tables like the one at http://www.asciitable.com. In the case of the above log lines, I was looking for a mapping that would make pressing [ on my keyboard actually result in the desired symbol appearing in Alacritty. The resulting mapping is:
+
+```
+  - { key: LBracket,    mods: Alt,            chars: "\x5B"              }
+```
+
+## Italian
+
+### Mac OS
+
+```
+  - { key: LBracket,    mods: Alt|Shift,      chars: "\x7B"              }
+  - { key: RBracket,    mods: Alt|Shift,      chars: "\x7D"              }
+  - { key: LBracket,    mods: Alt,            chars: "\x5B"              }
+  - { key: RBracket,    mods: Alt,            chars: "\x5D"              }
+  - { key: Semicolon,   mods: Alt,            chars: "\x40"              }
+  - { key: Apostrophe,  mods: Alt,            chars: "\x23"              }
+  - { key: Caret,       mods: Alt,            chars: "\x60"              }
+  - { key: Key5,        mods: Alt,            chars: "\x7E"              }
+```
+
+## Spanish
+
+### Mac OS
+
+```
+  - { key: Caret,    mods: Alt,     chars: "\x5C"                        }
+  - { key: Key1,     mods: Alt,     chars: "|"                           }
+  - { key: Key2,     mods: Alt,     chars: "@"                           }
+  - { key: Key3,     mods: Alt,     chars: "#"                           }
+  - { key: Key6,     mods: Alt,     chars: "¬"                           }
+  - { key: LBracket, mods: Alt,     chars: "\x5B"                        }
+  - { key: RBracket, mods: Alt,     chars: "\x5D"                        }
+  - { key: Apostrophe,  mods: Alt,  chars: "\x7B"                        }
+  - { key: Backslash,   mods: Alt,  chars: "\x7D"                        }
+```
