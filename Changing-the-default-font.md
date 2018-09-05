@@ -1,4 +1,4 @@
-Changing the default font is quite easy. Just edit your `~/.alacritty/alacritty.yml` config file.
+Changing the default font is quite easy. Just edit your `~/.config/alacritty/alacritty.yml` config file.
 
 For example: to change your font to Droid Sans Mono, do this:
 
