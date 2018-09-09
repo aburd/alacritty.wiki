@@ -859,33 +859,34 @@ colors:
   # Default colors
   primary:
     background: '0x212121'
-    foreground: '0xC0C5CE'
+    foreground: '0xc0c5ce'
+    bright_foreground: '0xf3f4f5'
 
   cursor:
     text: '0x212121'
-    cursor: '0xC0C5CE'
+    cursor: '0xc0c5ce'
 
   # Normal colors
   normal:
     black:   '0x212121'
-    red:     '0xE57373'
-    green:   '0xA6BC69'
-    yellow:  '0xFAC863'
-    blue:    '0x6699CC'
-    magenta: '0xC594C5'
-    cyan:    '0x5FB3B3'
-    white:   '0xC0C5CE'
+    red:     '0xe57373'
+    green:   '0xa6bc69'
+    yellow:  '0xfac863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xc0c5ce'
 
   # Bright colors
   bright:
-    black:   '0x65737E'
-    red:     '0xE57373'
-    green:   '0xA6BC69'
-    yellow:  '0xFAC863'
-    blue:    '0x6699CC'
-    magenta: '0xC594C5'
-    cyan:    '0x5FB3B3'
-    white:   '0xD8DEE9'
+    black:   '0x5c5c5c'
+    red:     '0xe57373'
+    green:   '0xa6bc69'
+    yellow:  '0xfac863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xf3f4f5'
 ```
 
 ## [Nova](https://github.com/trevordmiller/nova-colors)
