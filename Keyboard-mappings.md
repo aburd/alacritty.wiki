@@ -69,3 +69,13 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: N,        mods: Alt,           chars: "\u007E"                }
   - { key: G,        mods: Alt,           chars: "\x40"                  }
 ```
+
+## Portuguese (pt_PT)
+### Mac OS
+```
+  - { key: Key8,        mods: Alt|Shift,      chars: "\x7B"              }
+  - { key: Key9,        mods: Alt|Shift,      chars: "\x7D"              }
+  - { key: Key8,        mods: Alt,            chars: "\x5B"              }
+  - { key: Key9,        mods: Alt,            chars: "\x5D"              }
+  - { key: Key2,        mods: Alt,            chars: "\x40"              }
+```
