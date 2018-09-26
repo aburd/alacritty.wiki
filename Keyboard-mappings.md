@@ -83,11 +83,11 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 ## German (de_DE)
 ### Mac OS
 ```
-  - { key: Key5,     mods: Alt,     chars: "\x5b"                        }
-  - { key: Key6,     mods: Alt,     chars: "\x5d"                        }
-  - { key: Key7,     mods: Alt|Shift,chars: "\x5c"                       }
-  - { key: Key7,     mods: Alt,     chars: "\x7c"                        }
-  - { key: Key8,     mods: Alt,     chars: "\x7b"                        }
-  - { key: Key9,     mods: Alt,     chars: "\x7d"                        }
-  - { key: L,        mods: Alt,     chars: "\x40"                        }
+  - { key: Key5,     mods: Alt,        chars: "\x5b"                     }
+  - { key: Key6,     mods: Alt,        chars: "\x5d"                     }
+  - { key: Key7,     mods: Alt|Shift,  chars: "\x5c"                     }
+  - { key: Key7,     mods: Alt,        chars: "\x7c"                     }
+  - { key: Key8,     mods: Alt,        chars: "\x7b"                     }
+  - { key: Key9,     mods: Alt,        chars: "\x7d"                     }
+  - { key: L,        mods: Alt,        chars: "\x40"                     }
 ```
