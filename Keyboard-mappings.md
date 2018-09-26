@@ -90,4 +90,4 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: Key8,     mods: Alt,     chars: "\x7b"                        }
   - { key: Key9,     mods: Alt,     chars: "\x7d"                        }
   - { key: L,        mods: Alt,     chars: "\x40"                        }
-´´´
+```
