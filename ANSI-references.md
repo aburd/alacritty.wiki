@@ -2,7 +2,7 @@ Welcome to the alacritty wiki!
 
 * A parser for DEC’s ANSI-compatible video terminals: http://vt100.net/emu/dec_ansi_parser
 * The Xterm source (considered a de-facto standard when it comes to escape sequences): https://github.com/joejulian/xterm
-* Xterm control sequences: https://www.xfree86.org/4.8.0/ctlseqs.html | http://invisible-island.net/xterm/ctlseqs/ctlseqs.html
+* Xterm control sequences: https://invisible-island.net/xterm/ctlseqs/ctlseqs.html
 * The TTY demystified - background information on TTYs: http://www.linusakesson.net/programming/tty/
 * XTerm testing resources: https://systemundertest.org/xterm/
 * ISO 2022 (describes some obscure character-encoding related escape sequences): https://en.wikipedia.org/wiki/ISO/IEC_2022
