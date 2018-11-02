@@ -92,7 +92,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: L,        mods: Alt,        chars: "\x40"                     }
 ```
 
-## Swedish (sv_SV)
+## Swedish (sv_SE)
 ### Mac OS
 ```
   - { key: Key1,      mods: Alt,          chars: "\xA9"                  }
@@ -119,4 +119,16 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: Key0,      mods: Alt|Shift,    chars: "≠"                     }
   - { key: Minus,     mods: Alt|Shift,    chars: "\xBF"                  }
 
+```
+### Windows
+```
+  - { key: Key2,      mods: Control|Alt,  chars: "\x40"                  }
+  - { key: Key3,      mods: Control|Alt,  chars: "\xA3"                  }
+  - { key: Key4,      mods: Control|Alt,  chars: "\x24"                  }
+  - { key: Key5,      mods: Control|Alt,  chars: "€"                     }
+  - { key: Key7,      mods: Control|Alt,  chars: "\x7B"                  }
+  - { key: Key8,      mods: Control|Alt,  chars: "\x5B"                  }
+  - { key: Key9,      mods: Control|Alt,  chars: "\x5D"                  }
+  - { key: Key0,      mods: Control|Alt,  chars: "\x7D"                  }
+  - { key: Equals,    mods: Control|Alt,  chars: "\x5C"                  }
 ```
