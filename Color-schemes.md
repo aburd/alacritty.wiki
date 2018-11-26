@@ -854,12 +854,12 @@ colors:
   # Default colors
   primary:
     background: '0x1b2b34'
-    foreground: '0xD8DEE9'
+    foreground: '0xd8dee9'
 
   # Colors the cursor will use if `custom_cursor_colors` is true
   cursor:
-    text: '0xec5f67'
-    cursor: '0xec5f67'
+    text: '0x1b2b34'
+    cursor: '0xffffff'
 
   # Normal colors
   normal:
