@@ -1,36 +1,184 @@
 # Color schemes
 
-## [Tender](https://github.com/huyvohcmc/tender-alacritty)
+## [Base16 Default Dark](https://github.com/chriskempson/base16)
 
 ```yaml
-# Colors (Tender)
+# Colors (Base16 Default Dark)
 colors:
   # Default colors
   primary:
+    background: '0x181818'
+    foreground: '0xd8d8d8'
+
+  # Colors the cursor will use if `custom_cursor_colors` is true
+  cursor:
+    text: '0xd8d8d8'
+    cursor: '0xd8d8d8'
+
+  # Normal colors
+  normal:
+    black:   '0x181818'
+    red:     '0xab4642'
+    green:   '0xa1b56c'
+    yellow:  '0xf7ca88'
+    blue:    '0x7cafc2'
+    magenta: '0xba8baf'
+    cyan:    '0x86c1b9'
+    white:   '0xd8d8d8'
+
+  # Bright colors
+  bright:
+    black:   '0x585858'
+    red:     '0xab4642'
+    green:   '0xa1b56c'
+    yellow:  '0xf7ca88'
+    blue:    '0x7cafc2'
+    magenta: '0xba8baf'
+    cyan:    '0x86c1b9'
+    white:   '0xf8f8f8'
+```
+
+## [Blood Moon](https://github.com/dguo/blood-moon)
+
+```yaml
+# Colors (Blood Moon)
+colors:
+  # Default colors
+  primary:
+    background: '0x10100E'
+    foreground: '0xC6C6C4'
+
+  # Normal colors
+  normal:
+    black:   '0x10100E'
+    red:     '0xC40233'
+    green:   '0x009F6B'
+    yellow:  '0xFFD700'
+    blue:    '0x0087BD'
+    magenta: '0x9A4EAE'
+    cyan:    '0x20B2AA'
+    white:   '0xC6C6C4'
+
+  # Bright colors
+  bright:
+    black:   '0x696969'
+    red:     '0xFF2400'
+    green:   '0x03C03C'
+    yellow:  '0xFDFF00'
+    blue:    '0x007FFF'
+    magenta: '0xFF1493'
+    cyan:    '0x00CCCC'
+    white:   '0xFFFAFA'
+```
+
+## [Darkside](https://github.com/daylerees/colour-schemes)
+
+```yaml
+# Colors (Darkside)
+colors:
+  primary:
+    background: "0x222324"
+    foreground: "0xBABABA"
+
+  # Normal colors
+  normal:
+    black:    "0x000000"
+    red:      "0xE8341C"
+    green:    "0x68C256"
+    yellow:   "0xF2D42C"
+    blue:     "0x1C98E8"
+    magenta:  "0x8E69C9"
+    cyan:     "0x1C98E8"
+    white:    "0xBABABA"
+
+  # Bright colors
+  bright:
+    black:    "0x666666"
+    red:      "0xE05A4F"
+    green:    "0x77B869"
+    yellow:   "0xEFD64B"
+    blue:     "0x387CD3"
+    magenta:  "0x957BBE"
+    cyan:     "0x3D97E2"
+    white:    "0xBABABA"
+```
+
+## [Darktooth](https://github.com/emacsfodder/emacs-theme-darktooth)
+
+```yaml
+# Colors (Darktooth)
+colors:
+
+  # Default colors
+  primary:
     background: '0x282828'
-    foreground: '0xeeeeee'
+    foreground: '0xfdf4c1'
 
   # Normal colors
   normal:
     black:   '0x282828'
-    red:     '0xf43753'
-    green:   '0xc9d05c'
-    yellow:  '0xffc24b'
-    blue:    '0xb3deef'
-    magenta: '0xd3b987'
-    cyan:    '0x73cef4'
-    white:   '0xeeeeee'
+    red:     '0x9d0006'
+    green:   '0x79740e'
+    yellow:  '0xb57614'
+    blue:    '0x076678'
+    magenta: '0x8f3f71'
+    cyan:    '0x00a7af'
+    white:   '0xfdf4c1'
 
   # Bright colors
   bright:
-    black:   '0x4c4c4c'
-    red:     '0xf43753'
-    green:   '0xc9d05c'
-    yellow:  '0xffc24b'
-    blue:    '0xb3deef'
-    magenta: '0xd3b987'
-    cyan:    '0x73cef4'
-    white:   '0xfeffff'
+    black:   '0x32302f'
+    red:     '0xfb4933'
+    green:   '0xb8bb26'
+    yellow:  '0xfabd2f'
+    blue:    '0x83a598'
+    magenta: '0xd3869b'
+    cyan:    '0x3fd7e5'
+    white:   '0xffffc8'
+
+  # Dim colors (Optional)
+  dim:
+    black:   '0x1d2021'
+    red:     '0x421e1e'
+    green:   '0x232b0f'
+    yellow:  '0x4d3b27'
+    blue:    '0x2b3c44'
+    magenta: '0x4e3d45'
+    cyan:    '0x205161'
+    white:   '0xf4e8ba'
+```
+
+## [Dracula](https://draculatheme.com/)
+
+```yaml
+# Colors (Dracula)
+colors:
+  # Default colors
+  primary:
+    background: '0x282a36'
+    foreground: '0xf8f8f2'
+
+  # Normal colors
+  normal:
+    black:   '0x000000'
+    red:     '0xff5555'
+    green:   '0x50fa7b'
+    yellow:  '0xf1fa8c'
+    blue:    '0xcaa9fa'
+    magenta: '0xff79c6'
+    cyan:    '0x8be9fd'
+    white:   '0xbfbfbf'
+
+  # Bright colors
+  bright:
+    black:   '0x282a35'
+    red:     '0xff6e67'
+    green:   '0x5af78e'
+    yellow:  '0xf4f99d'
+    blue:    '0xcaa9fa'
+    magenta: '0xff92d0'
+    cyan:    '0x9aedfe'
+    white:   '0xe6e6e6'
 ```
 
 ## [Gruvbox](https://github.com/morhetz/gruvbox)
@@ -67,8 +215,6 @@ colors:
     cyan:    '0x427b58'
     white:   '0x3c3836'
 ```
-
-
 ```yaml
 # Colors (Gruvbox dark)
 colors:
@@ -101,6 +247,392 @@ colors:
     cyan:    '0x8ec07c'
     white:   '0xebdbb2'
 ```
+
+## [Hybrid](https://github.com/w0ng/vim-hybrid)
+
+```yaml
+# Colors (Hybrid)
+colors:
+  # Default colors
+  primary:
+    background: '0x27292c'
+    foreground: '0xd0d2d1'
+
+  # Normal colors
+  normal:
+    black:   '0x35383b'
+    red:     '0xb05655'
+    green:   '0x769972'
+    yellow:  '0xe1a574'
+    blue:    '0x7693ac'
+    magenta: '0x977ba0'
+    cyan:    '0x749e99'
+    white:   '0x848b92'
+
+  # Bright colors
+  bright:
+    black:   '0x484c52'
+    red:     '0xd27c7b'
+    green:   '0xdffebe'
+    yellow:  '0xf0d189'
+    blue:    '0x96b1c9'
+    magenta: '0xbfa5c7'
+    cyan:    '0x9fc9c3'
+    white:   '0xfcf7e2'
+```
+
+## [Hyper](https://hyper.is/)
+
+```yaml
+# Colors (Hyper)
+colors:
+  # Default colors
+  primary:
+    background: '0x000000'
+    foreground: '0xffffff'
+  cursor:
+    text: '0xF81CE5'
+    cursor: '0xffffff'
+
+  # Normal colors
+  normal:
+    black:   '0x000000'
+    red:     '0xfe0100'
+    green:   '0x33ff00'
+    yellow:  '0xfeff00'
+    blue:    '0x0066ff'
+    magenta: '0xcc00ff'
+    cyan:    '0x00ffff'
+    white:   '0xd0d0d0'
+
+  # Bright colors
+  bright:
+    black:   '0x808080'
+    red:     '0xfe0100'
+    green:   '0x33ff00'
+    yellow:  '0xfeff00'
+    blue:    '0x0066ff'
+    magenta: '0xcc00ff'
+    cyan:    '0x00ffff'
+    white:   '0xFFFFFF'
+```
+
+## [IR Black](https://github.com/twerth/ir_black)
+
+```yaml
+# Colors (IR Black)
+colors:
+  # Default colors
+  primary:
+    background: '0x000000'
+    foreground: '0xffffff'
+
+  cursor:
+    text: '0xffffff'
+    cursor: '0xffffff'
+
+  # Normal colors
+  normal:
+    black:   '0x4e4e4e'
+    red:     '0xff6c60'
+    green:   '0xa8ff60'
+    yellow:  '0xffffb6'
+    blue:    '0x96cbfe'
+    magenta: '0xff73fd'
+    cyan:    '0xc6c5fe'
+    white:   '0xeeeeee'
+
+  # Bright colors
+  bright:
+    black:   '0x7c7c7c'
+    red:     '0xffb6b0'
+    green:   '0xceffab'
+    yellow:  '0xffffcb'
+    blue:    '0xb5dcfe'
+    magenta: '0xff9cfe'
+    cyan:    '0xdfdffe'
+    white:   '0xffffff'
+```
+
+## iTerm Default
+
+```yaml
+# Colors (iTerm 2 default theme)
+colors:
+ # Default colors
+ primary:
+   background: '0x101421'
+   foreground: '0xfffbf6'
+
+ # Normal colors
+ normal:
+   black:   '0x2e2e2e'
+   red:     '0xeb4129'
+   green:   '0xabe047'
+   yellow:  '0xf6c744'
+   blue:    '0x47a0f3'
+   magenta: '0x7b5cb0'
+   cyan:    '0x64dbed'
+   white:   '0xe5e9f0'
+
+ # Bright colors
+ bright:
+   black:   '0x565656'
+   red:     '0xec5357'
+   green:   '0xc0e17d'
+   yellow:  '0xf9da6a'
+   blue:    '0x49a4f8'
+   magenta: '0xa47de9'
+   cyan:    '0x99faf2'
+   white:   '0xffffff'
+```
+
+## [Material Theme](https://github.com/equinusocio/material-theme)
+
+```yaml
+# Colors (Material Theme)
+colors:
+  # Default colors
+  primary:
+    background: '0x1e282d'
+    foreground: '0xc4c7d1'
+
+  # Normal colors
+  normal:
+    black:   '0x666666'
+    red:     '0xeb606b'
+    green:   '0xc3e88d'
+    yellow:  '0xf7eb95'
+    blue:    '0x80cbc4'
+    magenta: '0xff2f90'
+    cyan:    '0xaeddff'
+    white:   '0xffffff'
+
+  # Bright colors
+  bright:
+    black:   '0xff262b'
+    red:     '0xeb606b'
+    green:   '0xc3e88d'
+    yellow:  '0xf7eb95'
+    blue:    '0x7dc6bf'
+    magenta: '0x6c71c4'
+    cyan:    '0x35434d'
+    white:   '0xffffff'
+```
+
+## Monokai
+
+```yaml
+# Colors (Monokai Dark)
+colors:
+  primary:
+    background: '0x272822'
+    foreground: '0xF8F8F2'
+
+  # Normal colors
+  normal:
+   black:   '0x272822'
+   red:     '0xF92672'
+   green:   '0xA6E22E'
+   yellow:  '0xF4BF75'
+   blue:    '0x66D9EF'
+   magenta: '0xAE81FF'
+   cyan:    '0xA1EFE4'
+   white:   '0xF8F8F2'
+
+  # Bright colors
+  bright:
+   black:   '0x75715E'
+   red:     '0xF92672'
+   green:   '0xA6E22E'
+   yellow:  '0xF4BF75'
+   blue:    '0x66D9EF'
+   magenta: '0xAE81FF'
+   cyan:    '0xA1EFE4'
+   white:   '0xF9F8F5'
+```
+
+## [Nord](https://github.com/arcticicestudio/nord)
+
+```yaml
+# Colors (Nord)
+colors:
+   # Default colors
+   primary:
+     background: '0x2E3440'
+     foreground: '0xD8DEE9'
+
+   # Normal colors
+   normal:
+     black:   '0x3B4252'
+     red:     '0xBF616A'
+     green:   '0xA3BE8C'
+     yellow:  '0xEBCB8B'
+     blue:    '0x81A1C1'
+     magenta: '0xB48EAD'
+     cyan:    '0x88C0D0'
+     white:   '0xE5E9F0'
+
+   # Bright colors
+   bright:
+     black:   '0x4C566A'
+     red:     '0xBF616A'
+     green:   '0xA3BE8C'
+     yellow:  '0xEBCB8B'
+     blue:    '0x81A1C1'
+     magenta: '0xB48EAD'
+     cyan:    '0x8FBCBB'
+     white:   '0xECEFF4'
+```
+
+## [Nova](https://github.com/trevordmiller/nova-colors)
+
+```yaml
+# Colors (Nova)
+colors:
+  # Default colors
+  primary:
+    background: '0x3C4C55'
+    foreground: '0xC5D4DD'
+
+  cursor:
+    text: '0x212121'
+    cursor: '0xC0C5CE'
+
+  # Normal colors
+  normal:
+    black:   '0x3C4C55'
+    red:     '0xDF8C8C'
+    green:   '0xA8CE93'
+    yellow:  '0xDADA93'
+    blue:    '0x83AFE5'
+    magenta: '0x9A93E1'
+    cyan:    '0x7FC1CA'
+    white:   '0xC5D4DD'
+
+  # Bright colors
+  bright:
+    black:   '0x899BA6'
+    red:     '0xF2C38F'
+    green:   '0xA8CE93'
+    yellow:  '0xDADA93'
+    blue:    '0x83AFE5'
+    magenta: '0xD18EC2'
+    cyan:    '0x7FC1CA'
+    white:   '0xE6EEF3'
+```
+
+## [Oceanic Next](https://github.com/voronianski/oceanic-next-color-scheme)
+
+```yaml
+# Colors (Oceanic Next)
+colors:
+  # Default colors
+  primary:
+    background: '0x1b2b34'
+    foreground: '0xd8dee9'
+
+  # Colors the cursor will use if `custom_cursor_colors` is true
+  cursor:
+    text: '0x1b2b34'
+    cursor: '0xffffff'
+
+  # Normal colors
+  normal:
+    black:   '0x343d46'
+    red:     '0xEC5f67'
+    green:   '0x99C794'
+    yellow:  '0xFAC863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xd8dee9'
+
+  # Bright colors
+  bright:
+    black:   '0x343d46'
+    red:     '0xEC5f67'
+    green:   '0x99C794'
+    yellow:  '0xFAC863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xd8dee9'
+```
+
+## One Dark
+
+```yaml
+# Colors (One Dark)
+colors:
+  # Default colors
+  primary:
+    background: '0x282c34'
+    foreground: '0xabb2bf'
+
+  # Normal colors
+  normal:
+    # NOTE: Use '0x131613' for the `black` color if you'd like to see
+    # black text on the background.
+    black:   '0x282c34'
+    red:     '0xe06c75'
+    green:   '0x98c379'
+    yellow:  '0xd19a66'
+    blue:    '0x61afef'
+    magenta: '0xc678dd'
+    cyan:    '0x56b6c2'
+    white:   '0xabb2bf'
+
+  # Bright colors
+  bright:
+    black:   '0x5c6370'
+    red:     '0xe06c75'
+    green:   '0x98c379'
+    yellow:  '0xd19a66'
+    blue:    '0x61afef'
+    magenta: '0xc678dd'
+    cyan:    '0x56b6c2'
+    white:   '0xffffff'
+```
+
+## [Oxide](https://github.com/dikiaap/dotfiles)
+
+```yaml
+# Colors (Oxide)
+colors:
+  # Default colors
+  primary:
+    background: '0x212121'
+    foreground: '0xc0c5ce'
+    bright_foreground: '0xf3f4f5'
+
+  cursor:
+    text: '0x212121'
+    cursor: '0xc0c5ce'
+
+  # Normal colors
+  normal:
+    black:   '0x212121'
+    red:     '0xe57373'
+    green:   '0xa6bc69'
+    yellow:  '0xfac863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xc0c5ce'
+
+  # Bright colors
+  bright:
+    black:   '0x5c5c5c'
+    red:     '0xe57373'
+    green:   '0xa6bc69'
+    yellow:  '0xfac863'
+    blue:    '0x6699cc'
+    magenta: '0xc594c5'
+    cyan:    '0x5fb3b3'
+    white:   '0xf3f4f5'
+```
+
 ## [Pencil](https://github.com/mattly/iterm-colors-pencil)
 
 ```yaml
@@ -158,6 +690,105 @@ colors:
    magenta: '0x6855de'
    cyan:    '0x4fb8cc'
    white:   '0xf1f1f1'
+```
+
+## [Seabird](https://github.com/nightsense/seabird)
+
+```yaml
+# Colors (Seagull)
+colors:
+  # Default colors
+  primary:
+    background: '0xffffff'
+    foreground: '0x61707a'
+
+  # Normal colors
+  normal:
+    black:   '0x0b141a'
+    red:     '0xff4053'
+    green:   '0x11ab00'
+    yellow:  '0xbf8c00'
+    blue:    '0x0099ff'
+    magenta: '0x9854ff'
+    cyan:    '0x00a5ab'
+    white:   '0xffffff'
+
+  # Bright colors
+  bright:
+    black:   '0x0b141a'
+    red:     '0xff4053'
+    green:   '0x11ab00'
+    yellow:  '0xbf8c00'
+    blue:    '0x0099ff'
+    magenta: '0x9854ff'
+    cyan:    '0x00a5ab'
+    white:   '0xffffff'
+```
+
+## [Seoul256](https://github.com/junegunn/seoul256.vim)
+
+```yaml
+# Colors (Seoul256)
+colors:
+  # Default colors
+  primary:
+    background: '0x3a3a3a'
+    foreground: '0xd0d0d0'
+
+  # Normal colors
+  normal:
+    black:   '0x4e4e4e'
+    red:     '0xd68787'
+    green:   '0x5f865f'
+    yellow:  '0xd8af5f'
+    blue:    '0x85add4'
+    magenta: '0xd7afaf'
+    cyan:    '0x87afaf'
+    white:   '0xd0d0d0'
+
+  # Bright colors
+  bright:
+    black:   '0x626262'
+    red:     '0xd75f87'
+    green:   '0x87af87'
+    yellow:  '0xffd787'
+    blue:    '0xadd4fb'
+    magenta: '0xffafaf'
+    cyan:    '0x87d7d7'
+    white:   '0xe4e4e4'
+```
+
+## [Snazzy](https://github.com/sindresorhus/hyper-snazzy)
+
+```yaml
+# Colors (Snazzy)
+colors:
+  # Default colors
+  primary:
+    background: '0x282a36'
+    foreground: '0xeff0eb'
+
+  # Normal colors
+  normal:
+    black:   '0x282a36'
+    red:     '0xff5c57'
+    green:   '0x5af78e'
+    yellow:  '0xf3f99d'
+    blue:    '0x57c7ff'
+    magenta: '0xff6ac1'
+    cyan:    '0x9aedfe'
+    white:   '0xf1f1f0'
+
+  # Bright colors
+  bright:
+    black:   '0x686868'
+    red:     '0xff5c57'
+    green:   '0x5af78e'
+    yellow:  '0xf3f99d'
+    blue:    '0x57c7ff'
+    magenta: '0xff6ac1'
+    cyan:    '0x9aedfe'
+    white:   '0xf1f1f0'
 ```
 
 ## [Solarized](http://ethanschoonover.com/solarized)
@@ -223,6 +854,142 @@ colors:
     white:   '0xfdf6e3' # base3
 ```
 
+## [Sourcerer](https://github.com/Xero/sourcerer)
+
+```yaml
+# scorcerer colors
+colors:
+  primary:
+    background: '0x222222'
+    foreground: '0xc2c2b0'
+
+  cursor:
+    text:   '0xc2c2b0'
+    cursor: '0xc2c2b0'
+
+  normal:
+    black:   '0x111111'
+    red:     '0xaa4450'
+    green:   '0x719611'
+    yellow:  '0xcc8800'
+    blue:    '0x6688aa'
+    magenta: '0x8f6f8f'
+    cyan:    '0x528b8b'
+    white:   '0xd3d3d3'
+
+  bright:
+    black:   '0x181818'
+    red:     '0xff6a6a'
+    green:   '0xb1d631'
+    yellow:  '0xff9800'
+    blue:    '0x90b0d1'
+    magenta: '0x8181a6'
+    cyan:    '0x87ceeb'
+    white:   '0xc1cdc1'
+```
+
+## [Taerminal](https://github.com/cozywigwam/iterm-taerminal)
+
+```yaml
+# Colors (Taerminal)
+colors:
+  # Default colors
+  primary:
+    background: '0x26282a'
+    foreground: '0xf0f0f0'
+  cursor:
+    background: '0xf0f0f0'
+    foreground: '0x26282a'
+
+  # Normal colors
+  normal:
+    black:   '0x26282a'
+    red:     '0xff8878'
+    green:   '0xb4fb73'
+    yellow:  '0xfffcb7'
+    blue:    '0x8bbce5'
+    magenta: '0xffb2fe'
+    cyan:    '0xa2e1f8'
+    white:   '0xf1f1f1'
+
+  # Bright colors
+  bright:
+    black:   '0x6f6f6f'
+    red:     '0xfe978b'
+    green:   '0xd6fcba'
+    yellow:  '0xfffed5'
+    blue:    '0xc2e3ff'
+    magenta: '0xffc6ff'
+    cyan:    '0xc0e9f8'
+    white:   '0xffffff'
+```
+
+## [Tangoish](https://en.wikipedia.org/wiki/Tango_Desktop_Project)
+
+```yaml
+# Colors (Tangoish)
+# Note: Orange is used in place of Cyan
+colors:
+  primary:
+    background: '0x2e3436'
+    foreground: '0xeeeeec'
+  
+  # Normal colors
+  normal:
+     black:   '0x2e3436'
+     red:     '0xcc0000'
+     green:   '0x73d216'
+     yellow:  '0xedd400'
+     blue:    '0x3465a4'
+     magenta: '0x75507b'
+     cyan:    '0xf57900'
+     white:   '0xd3d7cf'
+
+  # Bright colors
+  bright:
+     black:   '0x2e3436'
+     red:     '0xef2929'
+     green:   '0x8ae234'
+     yellow:  '0xfce94f'
+     blue:    '0x729fcf'
+     magenta: '0xad7fa8'
+     cyan:    '0xfcaf3e'
+     white:   '0xeeeeec'
+```
+
+## [Tender](https://github.com/huyvohcmc/tender-alacritty)
+
+```yaml
+# Colors (Tender)
+colors:
+  # Default colors
+  primary:
+    background: '0x282828'
+    foreground: '0xeeeeee'
+
+  # Normal colors
+  normal:
+    black:   '0x282828'
+    red:     '0xf43753'
+    green:   '0xc9d05c'
+    yellow:  '0xffc24b'
+    blue:    '0xb3deef'
+    magenta: '0xd3b987'
+    cyan:    '0x73cef4'
+    white:   '0xeeeeee'
+
+  # Bright colors
+  bright:
+    black:   '0x4c4c4c'
+    red:     '0xf43753'
+    green:   '0xc9d05c'
+    yellow:  '0xffc24b'
+    blue:    '0xb3deef'
+    magenta: '0xd3b987'
+    cyan:    '0x73cef4'
+    white:   '0xfeffff'
+```
+
 ## Terminal.app
 
 ```yaml
@@ -254,39 +1021,6 @@ colors:
     magenta: '0xe500e5'
     cyan:    '0x00e5e5'
     white:   '0xe5e5e5'
-```
-
-## [Tomorrow Night Bright](https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night-bright)
-
-```yaml
-# Colors (Tomorrow Night Bright)
-colors:
-  # Default colors
-  primary:
-    background: '0x000000'
-    foreground: '0xeaeaea'
-
-  # Normal colors
-  normal:
-    black:   '0x000000'
-    red:     '0xd54e53'
-    green:   '0xb9ca4a'
-    yellow:  '0xe6c547'
-    blue:    '0x7aa6da'
-    magenta: '0xc397d8'
-    cyan:    '0x70c0ba'
-    white:   '0x424242'
-
-  # Bright colors
-  bright:
-    black:   '0x666666'
-    red:     '0xff3334'
-    green:   '0x9ec400'
-    yellow:  '0xe7c547'
-    blue:    '0x7aa6da'
-    magenta: '0xb77ee0'
-    cyan:    '0x54ced6'
-    white:   '0x2a2a2a'
 ```
 
 ## [Tomorrow Night](https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night)
@@ -327,308 +1061,37 @@ colors:
     white:   '0x282a2e'
 ```
 
-## [Dracula](https://draculatheme.com/)
+## [Tomorrow Night Bright](https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night-bright)
 
 ```yaml
-# Colors (Dracula)
-colors:
-  # Default colors
-  primary:
-    background: '0x282a36'
-    foreground: '0xf8f8f2'
-
-  # Normal colors
-  normal:
-    black:   '0x000000'
-    red:     '0xff5555'
-    green:   '0x50fa7b'
-    yellow:  '0xf1fa8c'
-    blue:    '0xcaa9fa'
-    magenta: '0xff79c6'
-    cyan:    '0x8be9fd'
-    white:   '0xbfbfbf'
-
-  # Bright colors
-  bright:
-    black:   '0x282a35'
-    red:     '0xff6e67'
-    green:   '0x5af78e'
-    yellow:  '0xf4f99d'
-    blue:    '0xcaa9fa'
-    magenta: '0xff92d0'
-    cyan:    '0x9aedfe'
-    white:   '0xe6e6e6'
-```
-
-## [Material Theme](https://github.com/equinusocio/material-theme)
-
-```yaml
-# Colors (Material Theme)
-colors:
-  # Default colors
-  primary:
-    background: '0x1e282d'
-    foreground: '0xc4c7d1'
-
-  # Normal colors
-  normal:
-    black:   '0x666666'
-    red:     '0xeb606b'
-    green:   '0xc3e88d'
-    yellow:  '0xf7eb95'
-    blue:    '0x80cbc4'
-    magenta: '0xff2f90'
-    cyan:    '0xaeddff'
-    white:   '0xffffff'
-
-  # Bright colors
-  bright:
-    black:   '0xff262b'
-    red:     '0xeb606b'
-    green:   '0xc3e88d'
-    yellow:  '0xf7eb95'
-    blue:    '0x7dc6bf'
-    magenta: '0x6c71c4'
-    cyan:    '0x35434d'
-    white:   '0xffffff'
-```
-
-## XTerm
-```yaml
-# XTerm's default colors
-colors:
-   # Default colors
-   primary:
-     background: '0x000000'
-     foreground: '0xffffff'
-   # Normal colors
-   normal:
-     black:   '0x000000'
-     red:     '0xcd0000'
-     green:   '0x00cd00'
-     yellow:  '0xcdcd00'
-     blue:    '0x0000ee'
-     magenta: '0xcd00cd'
-     cyan:    '0x00cdcd'
-     white:   '0xe5e5e5'
-
-   # Bright colors
-   bright:
-     black:   '0x7f7f7f'
-     red:     '0xff0000'
-     green:   '0x00ff00'
-     yellow:  '0xffff00'
-     blue:    '0x5c5cff'
-     magenta: '0xff00ff'
-     cyan:    '0x00ffff'
-     white:   '0xffffff'
-```
-
-## [Base16 Default Dark](https://github.com/chriskempson/base16)
-```yaml
-# Colors (Base16 Default Dark)
-colors:
-  # Default colors
-  primary:
-    background: '0x181818'
-    foreground: '0xd8d8d8'
-
-  # Colors the cursor will use if `custom_cursor_colors` is true
-  cursor:
-    text: '0xd8d8d8'
-    cursor: '0xd8d8d8'
-
-  # Normal colors
-  normal:
-    black:   '0x181818'
-    red:     '0xab4642'
-    green:   '0xa1b56c'
-    yellow:  '0xf7ca88'
-    blue:    '0x7cafc2'
-    magenta: '0xba8baf'
-    cyan:    '0x86c1b9'
-    white:   '0xd8d8d8'
-
-  # Bright colors
-  bright:
-    black:   '0x585858'
-    red:     '0xab4642'
-    green:   '0xa1b56c'
-    yellow:  '0xf7ca88'
-    blue:    '0x7cafc2'
-    magenta: '0xba8baf'
-    cyan:    '0x86c1b9'
-    white:   '0xf8f8f8'
-```
-
-## [Taerminal](https://github.com/cozywigwam/iterm-taerminal)
-```yaml
-# Colors (Taerminal)
-colors:
-  # Default colors
-  primary:
-    background: '0x26282a'
-    foreground: '0xf0f0f0'
-  cursor:
-    background: '0xf0f0f0'
-    foreground: '0x26282a'
-
-  # Normal colors
-  normal:
-    black:   '0x26282a'
-    red:     '0xff8878'
-    green:   '0xb4fb73'
-    yellow:  '0xfffcb7'
-    blue:    '0x8bbce5'
-    magenta: '0xffb2fe'
-    cyan:    '0xa2e1f8'
-    white:   '0xf1f1f1'
-
-  # Bright colors
-  bright:
-    black:   '0x6f6f6f'
-    red:     '0xfe978b'
-    green:   '0xd6fcba'
-    yellow:  '0xfffed5'
-    blue:    '0xc2e3ff'
-    magenta: '0xffc6ff'
-    cyan:    '0xc0e9f8'
-    white:   '0xffffff'
-```
-
-## [Hyper](https://hyper.is/)
-```yaml
-# Colors (Hyper)
+# Colors (Tomorrow Night Bright)
 colors:
   # Default colors
   primary:
     background: '0x000000'
-    foreground: '0xffffff'
-  cursor:
-    text: '0xF81CE5'
-    cursor: '0xffffff'
+    foreground: '0xeaeaea'
 
   # Normal colors
   normal:
     black:   '0x000000'
-    red:     '0xfe0100'
-    green:   '0x33ff00'
-    yellow:  '0xfeff00'
-    blue:    '0x0066ff'
-    magenta: '0xcc00ff'
-    cyan:    '0x00ffff'
-    white:   '0xd0d0d0'
+    red:     '0xd54e53'
+    green:   '0xb9ca4a'
+    yellow:  '0xe6c547'
+    blue:    '0x7aa6da'
+    magenta: '0xc397d8'
+    cyan:    '0x70c0ba'
+    white:   '0x424242'
 
   # Bright colors
   bright:
-    black:   '0x808080'
-    red:     '0xfe0100'
-    green:   '0x33ff00'
-    yellow:  '0xfeff00'
-    blue:    '0x0066ff'
-    magenta: '0xcc00ff'
-    cyan:    '0x00ffff'
-    white:   '0xFFFFFF'
-```
-
-## [Nord](https://github.com/arcticicestudio/nord)
-```yaml
-# Colors (Nord)
-colors:
-   # Default colors
-   primary:
-     background: '0x2E3440'
-     foreground: '0xD8DEE9'
-
-   # Normal colors
-   normal:
-     black:   '0x3B4252'
-     red:     '0xBF616A'
-     green:   '0xA3BE8C'
-     yellow:  '0xEBCB8B'
-     blue:    '0x81A1C1'
-     magenta: '0xB48EAD'
-     cyan:    '0x88C0D0'
-     white:   '0xE5E9F0'
-
-   # Bright colors
-   bright:
-     black:   '0x4C566A'
-     red:     '0xBF616A'
-     green:   '0xA3BE8C'
-     yellow:  '0xEBCB8B'
-     blue:    '0x81A1C1'
-     magenta: '0xB48EAD'
-     cyan:    '0x8FBCBB'
-     white:   '0xECEFF4'
-```
-
-## One Dark
-
-```yaml
-# Colors (One Dark)
-colors:
-  # Default colors
-  primary:
-    background: '0x282c34'
-    foreground: '0xabb2bf'
-
-  # Normal colors
-  normal:
-    # NOTE: Use '0x131613' for the `black` color if you'd like to see
-    # black text on the background.
-    black:   '0x282c34'
-    red:     '0xe06c75'
-    green:   '0x98c379'
-    yellow:  '0xd19a66'
-    blue:    '0x61afef'
-    magenta: '0xc678dd'
-    cyan:    '0x56b6c2'
-    white:   '0xabb2bf'
-
-  # Bright colors
-  bright:
-    black:   '0x5c6370'
-    red:     '0xe06c75'
-    green:   '0x98c379'
-    yellow:  '0xd19a66'
-    blue:    '0x61afef'
-    magenta: '0xc678dd'
-    cyan:    '0x56b6c2'
-    white:   '0xffffff'
-```
-
-## iTerm Default
-
-```yaml
-# Colors (iTerm 2 default theme)
-colors:
- # Default colors
- primary:
-   background: '0x101421'
-   foreground: '0xfffbf6'
-
- # Normal colors
- normal:
-   black:   '0x2e2e2e'
-   red:     '0xeb4129'
-   green:   '0xabe047'
-   yellow:  '0xf6c744'
-   blue:    '0x47a0f3'
-   magenta: '0x7b5cb0'
-   cyan:    '0x64dbed'
-   white:   '0xe5e9f0'
-
- # Bright colors
- bright:
-   black:   '0x565656'
-   red:     '0xec5357'
-   green:   '0xc0e17d'
-   yellow:  '0xf9da6a'
-   blue:    '0x49a4f8'
-   magenta: '0xa47de9'
-   cyan:    '0x99faf2'
-   white:   '0xffffff'
+    black:   '0x666666'
+    red:     '0xff3334'
+    green:   '0x9ec400'
+    yellow:  '0xe7c547'
+    blue:    '0x7aa6da'
+    magenta: '0xb77ee0'
+    cyan:    '0x54ced6'
+    white:   '0x2a2a2a'
 ```
 
 ## [Wombat](https://github.com/djoyner/iTerm2-wombat)
@@ -664,493 +1127,34 @@ colors:
     white:   '0xffffff'
 ```
 
-## [Snazzy](https://github.com/sindresorhus/hyper-snazzy)
+## XTerm
 
 ```yaml
-# Colors (Snazzy)
+# XTerm's default colors
 colors:
-  # Default colors
-  primary:
-    background: '0x282a36'
-    foreground: '0xeff0eb'
+   # Default colors
+   primary:
+     background: '0x000000'
+     foreground: '0xffffff'
+   # Normal colors
+   normal:
+     black:   '0x000000'
+     red:     '0xcd0000'
+     green:   '0x00cd00'
+     yellow:  '0xcdcd00'
+     blue:    '0x0000ee'
+     magenta: '0xcd00cd'
+     cyan:    '0x00cdcd'
+     white:   '0xe5e5e5'
 
-  # Normal colors
-  normal:
-    black:   '0x282a36'
-    red:     '0xff5c57'
-    green:   '0x5af78e'
-    yellow:  '0xf3f99d'
-    blue:    '0x57c7ff'
-    magenta: '0xff6ac1'
-    cyan:    '0x9aedfe'
-    white:   '0xf1f1f0'
-
-  # Bright colors
-  bright:
-    black:   '0x686868'
-    red:     '0xff5c57'
-    green:   '0x5af78e'
-    yellow:  '0xf3f99d'
-    blue:    '0x57c7ff'
-    magenta: '0xff6ac1'
-    cyan:    '0x9aedfe'
-    white:   '0xf1f1f0'
-```
-
-## [Hybrid](https://github.com/w0ng/vim-hybrid)
-
-```yaml
-# Colors (Hybrid)
-colors:
-  # Default colors
-  primary:
-    background: '0x27292c'
-    foreground: '0xd0d2d1'
-
-  # Normal colors
-  normal:
-    black:   '0x35383b'
-    red:     '0xb05655'
-    green:   '0x769972'
-    yellow:  '0xe1a574'
-    blue:    '0x7693ac'
-    magenta: '0x977ba0'
-    cyan:    '0x749e99'
-    white:   '0x848b92'
-
-  # Bright colors
-  bright:
-    black:   '0x484c52'
-    red:     '0xd27c7b'
-    green:   '0xdffebe'
-    yellow:  '0xf0d189'
-    blue:    '0x96b1c9'
-    magenta: '0xbfa5c7'
-    cyan:    '0x9fc9c3'
-    white:   '0xfcf7e2'
-```
-
-## [Darktooth](https://github.com/emacsfodder/emacs-theme-darktooth)
-
-```yaml
-
-# Colors (Darktooth)
-colors:
-
-  # Default colors
-  primary:
-    background: '0x282828'
-    foreground: '0xfdf4c1'
-
-  # Normal colors
-  normal:
-    black:   '0x282828'
-    red:     '0x9d0006'
-    green:   '0x79740e'
-    yellow:  '0xb57614'
-    blue:    '0x076678'
-    magenta: '0x8f3f71'
-    cyan:    '0x00a7af'
-    white:   '0xfdf4c1'
-
-  # Bright colors
-  bright:
-    black:   '0x32302f'
-    red:     '0xfb4933'
-    green:   '0xb8bb26'
-    yellow:  '0xfabd2f'
-    blue:    '0x83a598'
-    magenta: '0xd3869b'
-    cyan:    '0x3fd7e5'
-    white:   '0xffffc8'
-
-  # Dim colors (Optional)
-  dim:
-    black:   '0x1d2021'
-    red:     '0x421e1e'
-    green:   '0x232b0f'
-    yellow:  '0x4d3b27'
-    blue:    '0x2b3c44'
-    magenta: '0x4e3d45'
-    cyan:    '0x205161'
-    white:   '0xf4e8ba'
-```
-
-## [Seabird](https://github.com/nightsense/seabird)
-
-```yaml
-# Colors (Seagull)
-colors:
-  # Default colors
-  primary:
-    background: '0xffffff'
-    foreground: '0x61707a'
-
-  # Normal colors
-  normal:
-    black:   '0x0b141a'
-    red:     '0xff4053'
-    green:   '0x11ab00'
-    yellow:  '0xbf8c00'
-    blue:    '0x0099ff'
-    magenta: '0x9854ff'
-    cyan:    '0x00a5ab'
-    white:   '0xffffff'
-
-  # Bright colors
-  bright:
-    black:   '0x0b141a'
-    red:     '0xff4053'
-    green:   '0x11ab00'
-    yellow:  '0xbf8c00'
-    blue:    '0x0099ff'
-    magenta: '0x9854ff'
-    cyan:    '0x00a5ab'
-    white:   '0xffffff'
-```
-
-## [IR Black](https://github.com/twerth/ir_black)
-
-```yaml
-# Colors (IR Black)
-colors:
-  # Default colors
-  primary:
-    background: '0x000000'
-    foreground: '0xffffff'
-
-  cursor:
-    text: '0xffffff'
-    cursor: '0xffffff'
-
-  # Normal colors
-  normal:
-    black:   '0x4e4e4e'
-    red:     '0xff6c60'
-    green:   '0xa8ff60'
-    yellow:  '0xffffb6'
-    blue:    '0x96cbfe'
-    magenta: '0xff73fd'
-    cyan:    '0xc6c5fe'
-    white:   '0xeeeeee'
-
-  # Bright colors
-  bright:
-    black:   '0x7c7c7c'
-    red:     '0xffb6b0'
-    green:   '0xceffab'
-    yellow:  '0xffffcb'
-    blue:    '0xb5dcfe'
-    magenta: '0xff9cfe'
-    cyan:    '0xdfdffe'
-    white:   '0xffffff'
-```
-
-## [Oceanic Next](https://github.com/voronianski/oceanic-next-color-scheme)
-
-```yaml
-# Colors (Oceanic Next)
-colors:
-  # Default colors
-  primary:
-    background: '0x1b2b34'
-    foreground: '0xd8dee9'
-
-  # Colors the cursor will use if `custom_cursor_colors` is true
-  cursor:
-    text: '0x1b2b34'
-    cursor: '0xffffff'
-
-  # Normal colors
-  normal:
-    black:   '0x343d46'
-    red:     '0xEC5f67'
-    green:   '0x99C794'
-    yellow:  '0xFAC863'
-    blue:    '0x6699cc'
-    magenta: '0xc594c5'
-    cyan:    '0x5fb3b3'
-    white:   '0xd8dee9'
-
-  # Bright colors
-  bright:
-    black:   '0x343d46'
-    red:     '0xEC5f67'
-    green:   '0x99C794'
-    yellow:  '0xFAC863'
-    blue:    '0x6699cc'
-    magenta: '0xc594c5'
-    cyan:    '0x5fb3b3'
-    white:   '0xd8dee9'
-```
-
-## [Oxide](https://github.com/dikiaap/dotfiles)
-
-```yaml
-# Colors (Oxide)
-colors:
-  # Default colors
-  primary:
-    background: '0x212121'
-    foreground: '0xc0c5ce'
-    bright_foreground: '0xf3f4f5'
-
-  cursor:
-    text: '0x212121'
-    cursor: '0xc0c5ce'
-
-  # Normal colors
-  normal:
-    black:   '0x212121'
-    red:     '0xe57373'
-    green:   '0xa6bc69'
-    yellow:  '0xfac863'
-    blue:    '0x6699cc'
-    magenta: '0xc594c5'
-    cyan:    '0x5fb3b3'
-    white:   '0xc0c5ce'
-
-  # Bright colors
-  bright:
-    black:   '0x5c5c5c'
-    red:     '0xe57373'
-    green:   '0xa6bc69'
-    yellow:  '0xfac863'
-    blue:    '0x6699cc'
-    magenta: '0xc594c5'
-    cyan:    '0x5fb3b3'
-    white:   '0xf3f4f5'
-```
-
-## [Nova](https://github.com/trevordmiller/nova-colors)
-
-```yaml
-# Colors (Nova)
-colors:
-  # Default colors
-  primary:
-    background: '0x3C4C55'
-    foreground: '0xC5D4DD'
-
-  cursor:
-    text: '0x212121'
-    cursor: '0xC0C5CE'
-
-  # Normal colors
-  normal:
-    black:   '0x3C4C55'
-    red:     '0xDF8C8C'
-    green:   '0xA8CE93'
-    yellow:  '0xDADA93'
-    blue:    '0x83AFE5'
-    magenta: '0x9A93E1'
-    cyan:    '0x7FC1CA'
-    white:   '0xC5D4DD'
-
-  # Bright colors
-  bright:
-    black:   '0x899BA6'
-    red:     '0xF2C38F'
-    green:   '0xA8CE93'
-    yellow:  '0xDADA93'
-    blue:    '0x83AFE5'
-    magenta: '0xD18EC2'
-    cyan:    '0x7FC1CA'
-    white:   '0xE6EEF3'
-```
-## [Sourcerer](https://github.com/Xero/sourcerer)
-
-```yaml
-# scorcerer colors
-colors:
-  primary:
-    background: '0x222222'
-    foreground: '0xc2c2b0'
-
-  cursor:
-    text:   '0xc2c2b0'
-    cursor: '0xc2c2b0'
-
-  normal:
-    black:   '0x111111'
-    red:     '0xaa4450'
-    green:   '0x719611'
-    yellow:  '0xcc8800'
-    blue:    '0x6688aa'
-    magenta: '0x8f6f8f'
-    cyan:    '0x528b8b'
-    white:   '0xd3d3d3'
-
-  bright:
-    black:   '0x181818'
-    red:     '0xff6a6a'
-    green:   '0xb1d631'
-    yellow:  '0xff9800'
-    blue:    '0x90b0d1'
-    magenta: '0x8181a6'
-    cyan:    '0x87ceeb'
-    white:   '0xc1cdc1'
-```
-
-## [Seoul256](https://github.com/junegunn/seoul256.vim)
-
-```yaml
-# Colors (Seoul256)
-colors:
-  # Default colors
-  primary:
-    background: '0x3a3a3a'
-    foreground: '0xd0d0d0'
-
-  # Normal colors
-  normal:
-    black:   '0x4e4e4e'
-    red:     '0xd68787'
-    green:   '0x5f865f'
-    yellow:  '0xd8af5f'
-    blue:    '0x85add4'
-    magenta: '0xd7afaf'
-    cyan:    '0x87afaf'
-    white:   '0xd0d0d0'
-
-  # Bright colors
-  bright:
-    black:   '0x626262'
-    red:     '0xd75f87'
-    green:   '0x87af87'
-    yellow:  '0xffd787'
-    blue:    '0xadd4fb'
-    magenta: '0xffafaf'
-    cyan:    '0x87d7d7'
-    white:   '0xe4e4e4'
-```
-
-## [Blood Moon](https://github.com/dguo/blood-moon)
-
-```yaml
-# Colors (Blood Moon)
-colors:
-  # Default colors
-  primary:
-    background: '0x10100E'
-    foreground: '0xC6C6C4'
-
-  # Normal colors
-  normal:
-    black:   '0x10100E'
-    red:     '0xC40233'
-    green:   '0x009F6B'
-    yellow:  '0xFFD700'
-    blue:    '0x0087BD'
-    magenta: '0x9A4EAE'
-    cyan:    '0x20B2AA'
-    white:   '0xC6C6C4'
-
-  # Bright colors
-  bright:
-    black:   '0x696969'
-    red:     '0xFF2400'
-    green:   '0x03C03C'
-    yellow:  '0xFDFF00'
-    blue:    '0x007FFF'
-    magenta: '0xFF1493'
-    cyan:    '0x00CCCC'
-    white:   '0xFFFAFA'
-```
-
-## [Tangoish](https://en.wikipedia.org/wiki/Tango_Desktop_Project)
-
-```yaml
-# Colors (Tangoish)
-# Note: Orange is used in place of Cyan
-colors:
-  primary:
-    background: '0x2e3436'
-    foreground: '0xeeeeec'
-  
-  # Normal colors
-  normal:
-     black:   '0x2e3436'
-     red:     '0xcc0000'
-     green:   '0x73d216'
-     yellow:  '0xedd400'
-     blue:    '0x3465a4'
-     magenta: '0x75507b'
-     cyan:    '0xf57900'
-     white:   '0xd3d7cf'
-
-  # Bright colors
-  bright:
-     black:   '0x2e3436'
-     red:     '0xef2929'
-     green:   '0x8ae234'
-     yellow:  '0xfce94f'
-     blue:    '0x729fcf'
-     magenta: '0xad7fa8'
-     cyan:    '0xfcaf3e'
-     white:   '0xeeeeec'
-```
-
-## [Darkside](https://github.com/daylerees/colour-schemes)
-
-```yaml
-# Colors (Darkside)
-colors:
-  primary:
-    background: "0x222324"
-    foreground: "0xBABABA"
-
-  # Normal colors
-  normal:
-    black:    "0x000000"
-    red:      "0xE8341C"
-    green:    "0x68C256"
-    yellow:   "0xF2D42C"
-    blue:     "0x1C98E8"
-    magenta:  "0x8E69C9"
-    cyan:     "0x1C98E8"
-    white:    "0xBABABA"
-
-  # Bright colors
-  bright:
-    black:    "0x666666"
-    red:      "0xE05A4F"
-    green:    "0x77B869"
-    yellow:   "0xEFD64B"
-    blue:     "0x387CD3"
-    magenta:  "0x957BBE"
-    cyan:     "0x3D97E2"
-    white:    "0xBABABA"
-```
-
-## Monokai
-
-```yaml
-# Colors (Monokai Dark)
-colors:
-  primary:
-    background: '0x272822'
-    foreground: '0xF8F8F2'
-
-  # Normal colors
-  normal:
-   black:   '0x272822'
-   red:     '0xF92672'
-   green:   '0xA6E22E'
-   yellow:  '0xF4BF75'
-   blue:    '0x66D9EF'
-   magenta: '0xAE81FF'
-   cyan:    '0xA1EFE4'
-   white:   '0xF8F8F2'
-
-  # Bright colors
-  bright:
-   black:   '0x75715E'
-   red:     '0xF92672'
-   green:   '0xA6E22E'
-   yellow:  '0xF4BF75'
-   blue:    '0x66D9EF'
-   magenta: '0xAE81FF'
-   cyan:    '0xA1EFE4'
-   white:   '0xF9F8F5'
+   # Bright colors
+   bright:
+     black:   '0x7f7f7f'
+     red:     '0xff0000'
+     green:   '0x00ff00'
+     yellow:  '0xffff00'
+     blue:    '0x5c5cff'
+     magenta: '0xff00ff'
+     cyan:    '0x00ffff'
+     white:   '0xffffff'
 ```
