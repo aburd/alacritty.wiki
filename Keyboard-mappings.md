@@ -144,3 +144,13 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: Key0,      mods: Control|Alt,  chars: "\x7D"                  }
   - { key: Equals,    mods: Control|Alt,  chars: "\x5C"                  }
 ```
+
+# Tmux workaround
+
+Launching `tmux` as the default shell in `alacritty` with the `-u` flag might bring back unicode symbols. In `alacritty.yml`:
+```
+shell:
+    program: /usr/local/bin/tmux
+    args:
+     - -u # force UTF-8 in tmux
+```
