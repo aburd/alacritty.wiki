@@ -32,8 +32,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 ```
   - { key: Comma,     mods: Command,      command:
       {program: "open", args: ["~/.config/alacritty/alacritty.yml"]}     }
-  - { key: N,         mods: Command,      command:
-      {program: "open", args: ["-n", "/Applications/Alacritty.app"]}     }
+  - { key: N,         mods: Command,      action: SpawnNewInstance       }
 ```
 
 ## Italian
