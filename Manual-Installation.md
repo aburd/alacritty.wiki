@@ -288,6 +288,8 @@ To install the completions for fish, run
 sudo cp alacritty-completions.fish $__fish_datadir/vendor_completions.d/alacritty.fish
 ```
 
+Note: In versions of fish > 3.0, use `$__fish_data_dir`.
+
 ## Terminfo
 
 The terminfo database contains entries describing the terminal
