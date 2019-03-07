@@ -1,8 +1,6 @@
-`alacritty`'s support for international keyboard layouts is currently a little wonky, causing mismatches between the key being pressed and the character that appears in the terminal. 
+## Syntax documentation
 
-Until a more permanent solution is implemented, this issue can be fixed by adding custom mappings to `alacritty`'s configuration file. This page aims to become a repository of mapping sets, one set for one specific layout/platform combination.
-
-The idea was originally discussed in the following issue: https://github.com/jwilm/alacritty/issues/1349 .
+While this includes some helpful examples and tips for changing keyboard mappings in Alacritty, the full syntax is documented in [the default configuration file](https://github.com/jwilm/alacritty/blob/master/alacritty.yml#L360-L444).
 
 ## How to create a mapping
 
@@ -21,15 +19,28 @@ We're interested in:
 - The value in between the brackets of `Some`, which is the one to use in the key property of the mapping
 - The boolean properties in `ModifiersState`, which indicate which modifiers to add in the mods property of the mapping (these can be concatenated using the `|` character)
 
-The hex value for the `chars` property can be looked up on ASCII tables like the one at http://www.asciitable.com. In the case of the above log lines, I was looking for a mapping that would make pressing [ on my keyboard actually result in the desired symbol appearing in Alacritty. The resulting mapping is:
+The value for the `chars` property can be any text string and supports hexadecimal escapes:
 
+```yml
+  # Insert the `[` character
+  - { key: LBracket, mods: Alt, chars: "[" }
+  # Send the Ctrl+C control using its hex value
+  - { key: T, mods: Control|Shift, chars: "\x03" }
 ```
-  - { key: LBracket,    mods: Alt,            chars: "\x5B"              }
+
+### The `virtual_keycode` is `None`
+
+If Alacritty is not able to find the correct keycode for the pressed key, it might be `None`. However, it's still possible to map the key yourself by using its scancode.
+
+The scancode is also printed in the output of `--print-events` and can be used directly in the `key` field of a mapping:
+
+```yml
+  - { key: 33, mods: Alt, chars: "[" }
 ```
 
 ## General Quality of Life Improvements
 ### MacOS
-```
+```yml
   - { key: Comma,     mods: Command,      command:
       {program: "open", args: ["~/.config/alacritty/alacritty.yml"]}     }
   - { key: N,         mods: Command,      action: SpawnNewInstance       }
@@ -37,7 +48,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## Italian
 ### Mac OS
-```
+```yml
   - { key: LBracket,    mods: Alt|Shift,      chars: "\x7B"              }
   - { key: RBracket,    mods: Alt|Shift,      chars: "\x7D"              }
   - { key: LBracket,    mods: Alt,            chars: "\x5B"              }
@@ -50,7 +61,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## Spanish
 ### Mac OS
-```
+```yml
   - { key: Caret,    mods: Alt,     chars: "\x5C"                        }
   - { key: Key1,     mods: Alt,     chars: "|"                           }
   - { key: Key2,     mods: Alt,     chars: "@"                           }
@@ -64,7 +75,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## Swiss German
 ### Mac OS
-```
+```yml
   - { key: Key3,     mods: Alt,           chars: "\x23"                  }
   - { key: Key5,     mods: Alt,           chars: "\x5b"                  }
   - { key: Key6,     mods: Alt,           chars: "\x5d"                  }
@@ -80,7 +91,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## Portuguese (pt_PT)
 ### Mac OS
-```
+```yml
   - { key: Key8,        mods: Alt|Shift,      chars: "\x7B"              }
   - { key: Key9,        mods: Alt|Shift,      chars: "\x7D"              }
   - { key: Key8,        mods: Alt,            chars: "\x5B"              }
@@ -90,7 +101,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## German (de_DE)
 ### Mac OS
-```
+```yml
   - { key: Key5,     mods: Alt,        chars: "\x5b"                     }
   - { key: Key6,     mods: Alt,        chars: "\x5d"                     }
   - { key: Key7,     mods: Alt|Shift,  chars: "\x5c"                     }
@@ -102,7 +113,7 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
 
 ## Swedish (sv_SE)
 ### Mac OS
-```
+```yml
   - { key: Key1,      mods: Alt,          chars: "\xA9"                  }
   - { key: Key2,      mods: Alt,          chars: "\x40"                  }
   - { key: Key3,      mods: Alt,          chars: "\xA3"                  }
@@ -131,8 +142,9 @@ The hex value for the `chars` property can be looked up on ASCII tables like the
   - { key: Slash,     mods: Command,      action: DecreaseFontSize       }
   - { key: Minus,     mods: Command,      action: IncreaseFontSize       }
 ```
+
 ### Windows
-```
+```yml
   - { key: Key2,      mods: Control|Alt,  chars: "\x40"                  }
   - { key: Key3,      mods: Control|Alt,  chars: "\xA3"                  }
   - { key: Key4,      mods: Control|Alt,  chars: "\x24"                  }
