@@ -554,6 +554,7 @@ colors:
 ```yaml
 # Colors (Monokai Dark)
 colors:
+  # Default colors
   primary:
     background: '0x272822'
     foreground: '0xF8F8F2'
