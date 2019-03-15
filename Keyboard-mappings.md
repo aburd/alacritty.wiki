@@ -139,6 +139,12 @@ The scancode is also printed in the output of `--print-events` and can be used d
   - { key: Key0,      mods: Alt,          chars: "≈"                     }
   - { key: Minus,     mods: Alt,          chars: "\xB1"                  }
 
+## sv_SE PC Layout ('{', '}', '\' and '|' characters):
+#  - { key: Key7,      mods: Alt,          chars: "\x7B"                  }
+#  - { key: Key0,      mods: Alt,          chars: "\x7D"                  }
+#  - { key: Minus,     mods: Alt,          chars: "\x5C"                  }
+#  - { key: Grave,     mods: Alt,          chars: "\x7C"                  }
+  
   - { key: Key1,      mods: Alt|Shift,    chars: "\xA1"                  }
   - { key: Key2,      mods: Alt|Shift,    chars: "”"                     }
   - { key: Key3,      mods: Alt|Shift,    chars: "\xA5"                  }
