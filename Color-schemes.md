@@ -589,7 +589,7 @@ colors:
 colors:
   # Default colors
   primary:
-    background: '0x403E41'
+    background: '0x2D2A2E'
     foreground: '0xFCFCFA'
 
   # Normal colors
