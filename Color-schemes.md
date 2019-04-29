@@ -485,6 +485,37 @@ colors:
    cyan:    '0x99faf2'
    white:   '0xffffff'
 ```
+## [Kitty](https://github.com/kovidgoyal/kitty/blob/master/kitty/config_data.py#L739-L762)
+
+```yaml
+colors:
+  # Default colors
+  primary:
+    background: '0x000000'
+    foreground: '0xdddddd'
+
+  # Normal colors
+  normal:
+    black:   '0x000000'
+    red:     '0xcc0403'
+    green:   '0x19cb00'
+    yellow:  '0xcecb00'
+    blue:    '0x0d73cc'
+    magenta: '0xcb1ed1'
+    cyan:    '0x0dcdcd'
+    white:   '0xdddddd'
+
+  # Bright colors
+  bright:
+    black:   '0x767676'
+    red:     '0xf2201f'
+    green:   '0x23fd00'
+    yellow:  '0xfffd00'
+    blue:    '0x1a8fff'
+    magenta: '0xfd28ff'
+    cyan:    '0x14ffff'
+    white:   '0xffffff'
+```
 
 ## [Material Theme](https://github.com/equinusocio/material-theme)
 
