@@ -44,6 +44,7 @@ The scancode is also printed in the output of `--print-events` and can be used d
   - { key: Comma,     mods: Command,      command:
       {program: "open", args: ["~/.config/alacritty/alacritty.yml"]}     }
   - { key: N,         mods: Command,      action: SpawnNewInstance       }
+  - { key: Space,     mods: Alt,          chars: " "                     }
 ```
 
 ## Italian
