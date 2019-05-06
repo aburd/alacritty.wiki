@@ -192,6 +192,18 @@ The scancode is also printed in the output of `--print-events` and can be used d
 ```
 
 
+## Belgian
+
+### Mac OS 
+```yml
+  - { key: LBracket,  mods: Alt,       chars: "{"                       }
+  - { key: RBracket,  mods: Alt,       chars: "}"                       }
+  - { key: LBracket,  mods: Alt|Shift, chars: "["                       }
+  - { key: RBracket,  mods: Alt|Shift, chars: "]"                       }
+  - { key: Backslash, mods: Alt|Shift, chars: "|"                       }
+```
+
+
 # Tmux workaround
 
 Launching `tmux` as the default shell in `alacritty` with the `-u` flag might bring back unicode symbols. In `alacritty.yml`:
