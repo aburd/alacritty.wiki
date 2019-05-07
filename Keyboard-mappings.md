@@ -200,7 +200,8 @@ The scancode is also printed in the output of `--print-events` and can be used d
   - { key: RBracket,  mods: Alt,       chars: "}"                       }
   - { key: LBracket,  mods: Alt|Shift, chars: "["                       }
   - { key: RBracket,  mods: Alt|Shift, chars: "]"                       }
-  - { key: Backslash, mods: Alt|Shift, chars: "|"                       }
+  - { key: 37,        mods: Alt|Shift, chars: "|"                       }
+  - { key: 47,        mods: Alt|Shift, chars: "\\"                      }
 ```
 
 
