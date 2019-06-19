@@ -1108,7 +1108,7 @@ colors:
 ## [Solarized](http://ethanschoonover.com/solarized)
 
 ```yaml
-# Colors (Solarized Light)
+# Colors (Solarized Dark)
 colors:
   # Default colors
   primary:
@@ -1138,7 +1138,7 @@ colors:
     white:   '0x002b36'
 ```
 ```yaml
-# Colors (Solarized Dark)
+# Colors (Solarized Light)
 colors:
   # Default colors
   primary:
