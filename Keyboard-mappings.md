@@ -19,7 +19,7 @@ We're interested in:
 - The value in between the brackets of `Some`, which is the one to use in the key property of the mapping
 - The boolean properties in `ModifiersState`, which indicate which modifiers to add in the mods property of the mapping (these can be concatenated using the `|` character)
 
-The value for the `chars` property can be any text string and supports hexadecimal escapes:
+The value for the `chars` property of each entry in `key_bindings:` can be any text string and supports hexadecimal escapes:
 
 ```yml
   # Insert the `[` character
