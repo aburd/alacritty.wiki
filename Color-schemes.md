@@ -2,6 +2,7 @@
 
 ## [Argonaut](https://github.com/pwaleczek/Argonaut-theme)
 
+```yaml
 colors:
   # Default colors
   primary:
