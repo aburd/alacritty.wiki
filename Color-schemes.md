@@ -1,5 +1,30 @@
 # Color schemes
 
+## Multiple Schemes
+You can define multiple color schemes and use anchors to choose which one Alacritty will use. For example:
+
+```yaml
+schemes:
+  solarized_light: &light
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+  solarized_dark: &dark
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+
+colors: *light
+```
+
+With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
+
 ## [Argonaut](https://github.com/pwaleczek/Argonaut-theme)
 
 ```yaml
