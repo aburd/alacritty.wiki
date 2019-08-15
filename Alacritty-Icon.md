@@ -15,7 +15,7 @@ Term+Scanlines:
 Yaniel from IRC has made an updated collection of logos for use as SVGs. In my limited testing (with my eyes) I've found these are overall better, and more crisp. The tarball can be downloaded from https://0x0.st/zO3I.gz. **Note:** The padding is a bit different with these logos.
 
 Simple:  
-<img src="https://raw.githubusercontent.com/nixpulvis/alacritty/new-logos/extra/logo/alacritty-simple.svg" width="100px" />
+![](https://raw.githubusercontent.com/nixpulvis/alacritty/new-logos/extra/logo/alacritty-simple.svg)
 
 Term:  
 <img src="https://raw.githubusercontent.com/nixpulvis/alacritty/new-logos/extra/logo/alacritty-term.svg" width="250px" />
