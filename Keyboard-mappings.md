@@ -234,6 +234,7 @@ shell:
      - -u # force UTF-8 in tmux
 ```
 
+
 If you want to achieve SpawnNewInstance functionality when using tmux as shell, try the following binding to your tmux configuration file (~/.tmux.conf):
 ```
 bind -n C run-shell 'alacritty --working-directory #{pane_current_path} -e tmux'
