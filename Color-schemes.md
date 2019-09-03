@@ -21,6 +21,9 @@ schemes:
       #...
 
 colors: *light
+
+# May want to try and experiment with this option depending on the color scheme.
+draw_bold_text_with_bright_colors: false
 ```
 
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
