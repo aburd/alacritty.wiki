@@ -4,7 +4,7 @@ Here lies a collection of user/developer provided scripts that for whatever reas
 
 ### 8 Bit Colors
 
-```
+```sh
 #!/usr/bin/env bash
 
 # Test 256 color support along with bold and dim attributes.
