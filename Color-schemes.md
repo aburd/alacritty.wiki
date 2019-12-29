@@ -1,5 +1,7 @@
 # Color schemes
 
+Colors can be set using the '#rrggbb' or '0xrrggbb' format (including the quotes to denote them as strings).
+
 ## Multiple Schemes
 You can define multiple color schemes and use anchors to choose which one Alacritty will use. For example:
 
