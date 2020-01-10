@@ -692,6 +692,7 @@ colors:
 
 ## [Jellybeans](https://github.com/nanotech/jellybeans.vim)
 ```yaml
+# Colors (Jellybeans)
 colors:
   # Default colors
   primary:
