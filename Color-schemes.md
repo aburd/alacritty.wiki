@@ -29,7 +29,7 @@ colors: *light
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
 
 <details>
-<summary>Here's how to use a script to render this page to such a scheme registry.</summary>
+<summary>Here's how to use a script to render this page to such a scheme registry and then run a "slideshow" of the themes.</summary>
 
 Feed [the markdown source of the page](Color-schemes.md) to the following Ruby script:
 
@@ -44,8 +44,8 @@ alcs0 = $<.each_with_object({y:false, t:[]}) { |l,ah|
   ah[:y] and l.strip=="```" and (ah[:y]=false;next)
   ah[:y] and (ah[:t].last||[]) << l
 }[:t]
-alcs1=alcs0[1..-1].each_with_object({}) {|e,ah| ah[e[0]]=YAML.load(e[1..-1].join)["colors"]}
-alcs2={"schemes"=>alcs1, "scheme_toc"=> alcs1.dup}
+alcs1=alcs0.each_with_object({}) {|e,ah| (e[1..-1].grep(/\A\s*[^#]/)[0]||"") =~ /colors:/ and ah[e[0]]=YAML.load(e[1..-1].join)["colors"]}
+alcs2={"schemes"=>alcs1,"scheme_toc"=> alcs1.dup}
 
 puts alcs2.to_yaml
 ```
@@ -62,9 +62,33 @@ schemes:
 scheme_toc:
   Afterglow: *1
   Argonaut: *2
-#... add your choice by hand
+```
+
+Then you can add your choice by hand:
+
+```yaml
 colors: *2
 ```
+Or, saving the output as _alcs.yml_, you can run a "slideshow" of themes as follows:
+
+- Invoke the terminal as `alacritty --config-file=alcs.yml`
+- Then invoke following script on _alcs.yml_:
+
+    ```shell
+    #!/bin/sh
+
+    cnf="$1"
+    tty=`tty`
+
+    ruby -ryaml -e 'puts YAML.load($<)["schemes"].keys' "$cnf"  | cat -n | \
+    while read j s; do
+        echo $j. $s
+        ruby -ryaml -i -e 'sch=$*.pop; cnf=YAML.load $<; cnf["colors"]=cnf["schemes"][sch]; puts cnf.to_yaml' "$cnf" "$s"
+        read < $tty
+    done
+    ```
+
+    Step next by hitting enter.
 </details>
 
 
