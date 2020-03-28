@@ -28,7 +28,7 @@ colors: *light
 
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
 
-You can generate such a scheme registry from the [markdown source of this page](Color-schemes.md) with this Ruby script:
+You can render this page to such a scheme registry by feeding its [markdown source](Color-schemes.md) to the following Ruby script:
 
 ```ruby
 #!/usr/bin/env ruby
@@ -42,7 +42,7 @@ alcs0 = $<.each_with_object({y:false, t:[]}) { |l,ah|
   ah[:y] and (ah[:t].last||[]) << l
 }[:t]
 alcs1=alcs0[1..-1].each_with_object({}) {|e,ah| ah[e[0]]=YAML.load(e[1..-1].join)["colors"]}
-alcs2={"schemes"=>alcs1}.tap{|ah| alcs1.each {|s,v| (ah["scheme_toc"]||={})[s]=v }}
+alcs2={"schemes"=>alcs1, "scheme_toc"=> alcs1.dup}
 
 puts alcs2.to_yaml
 ```
