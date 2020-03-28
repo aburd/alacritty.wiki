@@ -36,20 +36,17 @@ You can generate such a scheme registry from the [markdown source of this page](
 require 'yaml'
 
 alcs0 = $<.each_with_object({y:false, t:[]}) { |l,ah|
-  l=~/## (?:\[([^\]]+)\]|(.*))/ and (ah[:t] << [{scheme: $1||$2}]; next)
+  l=~/\A## (?:\[([^\]]+)\]|(.*))/ and (ah[:t] << [$1||$2]; next)
   l.strip=="```yaml" and (ah[:y]=true; next)
   ah[:y] and l.strip=="```" and (ah[:y]=false;next)
   ah[:y] and (ah[:t].last||[]) << l
 }[:t]
-alcs1=alcs0[1..-1].each_with_object({}) {|e,ah| ah[e[0][:scheme]]=YAML.load(e[1..-1].join)["colors"]}
-alcs2={"schemes"=>alcs1}.tap{|ah|
-  k="scheme_toc"
-  ah[k]={}
-  ah["schemes"].each {|s,v| ah[k][s]=v }
-}
+alcs1=alcs0[1..-1].each_with_object({}) {|e,ah| ah[e[0]]=YAML.load(e[1..-1].join)["colors"]}
+alcs2={"schemes"=>alcs1}.tap{|ah| alcs1.each {|s,v| (ah["scheme_toc"]||={})[s]=v }}
 
 puts alcs2.to_yaml
 ```
+
 That gives you something like:
 
 ```yaml
