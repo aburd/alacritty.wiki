@@ -28,7 +28,10 @@ colors: *light
 
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
 
-You can render this page to such a scheme registry by feeding its [markdown source](Color-schemes.md) to the following Ruby script:
+<details>
+<summary>Here's how to use a script to render this page to such a scheme registry.</summary>
+
+Feed [the markdown source of the page](Color-schemes.md) to the following Ruby script:
 
 ```ruby
 #!/usr/bin/env ruby
@@ -62,6 +65,7 @@ scheme_toc:
 #... add your choice by hand
 colors: *2
 ```
+</details>
 
 
 ## [Afterglow](https://github.com/YabataDesign/afterglow-theme)
