@@ -28,6 +28,45 @@ colors: *light
 
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
 
+You can generate such a scheme registry from the [markdown source of this page](Color-schemes.md) with this Ruby script:
+
+```ruby
+#!/usr/bin/env ruby
+
+require 'yaml'
+
+alcs0 = $<.each_with_object({y:false, t:[]}) { |l,ah|
+  l=~/## (?:\[([^\]]+)\]|(.*))/ and (ah[:t] << [{scheme: $1||$2}]; next)
+  l.strip=="```yaml" and (ah[:y]=true; next)
+  ah[:y] and l.strip=="```" and (ah[:y]=false;next)
+  ah[:y] and (ah[:t].last||[]) << l
+}[:t]
+alcs1=alcs0[1..-1].each_with_object({}) {|e,ah| ah[e[0][:scheme]]=YAML.load(e[1..-1].join)["colors"]}
+alcs2={"schemes"=>alcs1}.tap{|ah|
+  k="scheme_toc"
+  ah[k]={}
+  ah["schemes"].each {|s,v| ah[k][s]=v }
+}
+
+puts alcs2.to_yaml
+```
+That gives you something like:
+
+```yaml
+schemes:
+  Afterglow: &1
+    primary:
+      background: "#2c2c2c"
+      foreground: "#d6d6d6"
+# ...
+scheme_toc:
+  Afterglow: *1
+  Argonaut: *2
+#... add your choice by hand
+colors: *2
+```
+
+
 ## [Afterglow](https://github.com/YabataDesign/afterglow-theme)
 
 ```yaml
