@@ -28,6 +28,35 @@ colors: *light
 
 With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
 
+### Toggling schemes
+If you want to toggle your colorscheme on the go, you will need to enable `live_config_reload`, and add a function like this to your `~/.(bash|zsh)rc`:
+```bash
+function toggle_colorscheme() {
+    local current_colorscheme;
+    local target_colorscheme
+    local config_file="${HOME}/.config/alacritty/alacritty.yml"
+
+    current_colorscheme="$(sed -n 's/^colors: \*\(.*\)/\1/p' "${config_file}")"
+
+    if [ "$current_colorscheme" = "dark" ]; then
+        target_colorscheme="light"
+    elif [ "$current_colorscheme" = "light" ]; then
+        target_colorscheme="dark"
+    fi
+
+    [[ ! -z "${target_colorscheme}" ]] &&\
+        sed -i "" "s/\(^colors: \*\).*/\1${target_colorscheme}/g" "${config_file}"
+}
+```
+After that you can call it on your shell or add a keybinding for it:
+```yaml
+key_bindings:
+  - {
+      key: F2,
+      command: { program: "zsh", args: ["-lic", "toggle_colorscheme"] },
+    }
+```
+
 ## [Afterglow](https://github.com/YabataDesign/afterglow-theme)
 
 ```yaml
