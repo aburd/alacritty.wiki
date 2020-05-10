@@ -991,7 +991,7 @@ colors:
     white: '#FFFFFF'
 ```
 
-## [Nightly](https://github.com/bluz71/vim-nightfly-guicolors)
+## [Nightfly](https://github.com/bluz71/vim-nightfly-guicolors)
 
 ```yaml
 # Colors (Nightfly)
