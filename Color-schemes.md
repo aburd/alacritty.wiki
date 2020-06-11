@@ -381,30 +381,30 @@ colors:
 # Colors (Darkside)
 colors:
   primary:
-    background: "#222324"
-    foreground: "#BABABA"
+    background: '#222324'
+    foreground: '#BABABA'
 
   # Normal colors
   normal:
-    black:    "#000000"
-    red:      "#E8341C"
-    green:    "#68C256"
-    yellow:   "#F2D42C"
-    blue:     "#1C98E8"
-    magenta:  "#8E69C9"
-    cyan:     "#1C98E8"
-    white:    "#BABABA"
+    black:    '#000000'
+    red:      '#E8341C'
+    green:    '#68C256'
+    yellow:   '#F2D42C'
+    blue:     '#1C98E8'
+    magenta:  '#8E69C9'
+    cyan:     '#1C98E8'
+    white:    '#BABABA'
 
   # Bright colors
   bright:
-    black:    "#666666"
-    red:      "#E05A4F"
-    green:    "#77B869"
-    yellow:   "#EFD64B"
-    blue:     "#387CD3"
-    magenta:  "#957BBE"
-    cyan:     "#3D97E2"
-    white:    "#BABABA"
+    black:    '#666666'
+    red:      '#E05A4F'
+    green:    '#77B869'
+    yellow:   '#EFD64B'
+    blue:     '#387CD3'
+    magenta:  '#957BBE'
+    cyan:     '#3D97E2'
+    white:    '#BABABA'
 ```
 
 ## [Darktooth](https://github.com/emacsfodder/emacs-theme-darktooth)
@@ -519,6 +519,7 @@ colors:
     cyan:    '#427b58'
     white:   '#3c3836'
 ```
+
 ```yaml
 # Colors (Gruvbox dark)
 colors:
@@ -696,35 +697,36 @@ colors:
 ```yaml
 # Colors (iTerm 2 default theme)
 colors:
- # Default colors
- primary:
-   background: '#101421'
-   foreground: '#fffbf6'
+  # Default colors
+  primary:
+    background: '#101421'
+    foreground: '#fffbf6'
 
  # Normal colors
- normal:
-   black:   '#2e2e2e'
-   red:     '#eb4129'
-   green:   '#abe047'
-   yellow:  '#f6c744'
-   blue:    '#47a0f3'
-   magenta: '#7b5cb0'
-   cyan:    '#64dbed'
-   white:   '#e5e9f0'
+  normal:
+    black:   '#2e2e2e'
+    red:     '#eb4129'
+    green:   '#abe047'
+    yellow:  '#f6c744'
+    blue:    '#47a0f3'
+    magenta: '#7b5cb0'
+    cyan:    '#64dbed'
+    white:   '#e5e9f0'
 
  # Bright colors
- bright:
-   black:   '#565656'
-   red:     '#ec5357'
-   green:   '#c0e17d'
-   yellow:  '#f9da6a'
-   blue:    '#49a4f8'
-   magenta: '#a47de9'
-   cyan:    '#99faf2'
-   white:   '#ffffff'
+  bright:
+    black:   '#565656'
+    red:     '#ec5357'
+    green:   '#c0e17d'
+    yellow:  '#f9da6a'
+    blue:    '#49a4f8'
+    magenta: '#a47de9'
+    cyan:    '#99faf2'
+    white:   '#ffffff'
 ```
 
 ## [Jellybeans](https://github.com/nanotech/jellybeans.vim)
+
 ```yaml
 # Colors (Jellybeans)
 colors:
@@ -830,6 +832,7 @@ colors:
     cyan:    '#35434d'
     white:   '#ffffff'
 ```
+
 ## Molokai
 
 ```yaml
@@ -1276,33 +1279,34 @@ colors:
     cyan:    '#4fb8cc'
     white:   '#f1f1f1'
 ```
+
 ```yaml
 # Colors (Pencil Dark)
 colors:
- # Default Colors
- primary:
-   background: '#212121'
-   foreground: '#f1f1f1'
- # Normal colors
- normal:
-   black:   '#212121'
-   red:     '#c30771'
-   green:   '#10a778'
-   yellow:  '#a89c14'
-   blue:    '#008ec4'
-   magenta: '#523c79'
-   cyan:    '#20a5ba'
-   white:   '#e0e0e0'
- # Bright colors
- bright:
-   black:   '#212121'
-   red:     '#fb007a'
-   green:   '#5fd7af'
-   yellow:  '#f3e430'
-   blue:    '#20bbfc'
-   magenta: '#6855de'
-   cyan:    '#4fb8cc'
-   white:   '#f1f1f1'
+  # Default Colors
+  primary:
+    background: '#212121'
+    foreground: '#f1f1f1'
+  # Normal colors
+  normal:
+    black:   '#212121'
+    red:     '#c30771'
+    green:   '#10a778'
+    yellow:  '#a89c14'
+    blue:    '#008ec4'
+    magenta: '#523c79'
+    cyan:    '#20a5ba'
+    white:   '#e0e0e0'
+  # Bright colors
+  bright:
+    black:   '#212121'
+    red:     '#fb007a'
+    green:   '#5fd7af'
+    yellow:  '#f3e430'
+    blue:    '#20bbfc'
+    magenta: '#6855de'
+    cyan:    '#4fb8cc'
+    white:   '#f1f1f1'
 ```
 
 ## [Seabird](https://github.com/nightsense/seabird)
@@ -1441,6 +1445,7 @@ colors:
     cyan:    '#93a1a1' # base1
     white:   '#fdf6e3' # base3
 ```
+
 ```yaml
 # Colors (Solarized Dark)
 colors:
@@ -1516,27 +1521,27 @@ colors:
 ```yaml
 # Colors (substrata)
 colors:
- primary:
-   background: '#191c25'
-   foreground: '#b5b4c9'
- normal:
-   black:   '#2e313d'
-   red:     '#cf8164'
-   green:   '#76a065'
-   yellow:  '#ab924c'
-   blue:    '#8296b0'
-   magenta: '#a18daf'
-   cyan:    '#659ea2'
-   white:   '#b5b4c9'
- bright:
-   black:   '#5b5f71'
-   red:     '#fe9f7c'
-   green:   '#92c47e'
-   yellow:  '#d2b45f'
-   blue:    '#a0b9d8'
-   magenta: '#c6aed7'
-   cyan:    '#7dc2c7'
-   white:   '#f0ecfe'
+  primary:
+    background: '#191c25'
+    foreground: '#b5b4c9'
+  normal:
+    black:   '#2e313d'
+    red:     '#cf8164'
+    green:   '#76a065'
+    yellow:  '#ab924c'
+    blue:    '#8296b0'
+    magenta: '#a18daf'
+    cyan:    '#659ea2'
+    white:   '#b5b4c9'
+  bright:
+    black:   '#5b5f71'
+    red:     '#fe9f7c'
+    green:   '#92c47e'
+    yellow:  '#d2b45f'
+    blue:    '#a0b9d8'
+    magenta: '#c6aed7'
+    cyan:    '#7dc2c7'
+    white:   '#f0ecfe'
 ```
 
 ## [Taerminal](https://github.com/cozywigwam/iterm-taerminal)
@@ -1616,7 +1621,7 @@ colors:
   primary:
     background: '#2e3436'
     foreground: '#eeeeec'
-  
+
   # Normal colors
   normal:
      black:   '#2e3436'
@@ -1705,6 +1710,7 @@ colors:
     cyan:    '#00e5e5'
     white:   '#e5e5e5'
 ```
+
 ```yaml
 # Colors (Terminal.app Basic)
 colors:
