@@ -1705,7 +1705,7 @@ colors:
     cyan:    '#00e5e5'
     white:   '#e5e5e5'
 ```
-```
+```yaml
 # Colors (Terminal.app Basic)
 colors:
   primary:
