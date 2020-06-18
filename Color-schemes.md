@@ -655,7 +655,7 @@ colors:
     white:   '#d2d4de'
 ```
 
-```
+```yaml
 # Colors (Iceberg Light)
 colors:
   # Default colors
