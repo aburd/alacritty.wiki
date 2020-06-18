@@ -807,30 +807,30 @@ colors:
 colors:
   # Default colors
   primary:
-    background: '#1e282d'
-    foreground: '#c4c7d1'
+    background: '#263238'
+    foreground: '#eeffff'
 
   # Normal colors
   normal:
-    black:   '#666666'
-    red:     '#eb606b'
-    green:   '#c3e88d'
-    yellow:  '#f7eb95'
-    blue:    '#80cbc4'
-    magenta: '#ff2f90'
-    cyan:    '#aeddff'
-    white:   '#ffffff'
+    black:   '#000000'  # Arbitrary
+    red:     '#e53935'
+    green:   '#91b859'
+    yellow:  '#ffb62c'
+    blue:    '#6182b8'
+    magenta: '#ff5370'  # Dark pink of the original material theme
+    cyan:    '#39adb5'
+    white:   '#a0a0a0'  # Arbitrary
 
   # Bright colors
   bright:
-    black:   '#ff262b'
-    red:     '#eb606b'
+    black:   '#4e4e4e'  # Arbitrary
+    red:     '#ff5370'
     green:   '#c3e88d'
-    yellow:  '#f7eb95'
-    blue:    '#7dc6bf'
-    magenta: '#6c71c4'
-    cyan:    '#35434d'
-    white:   '#ffffff'
+    yellow:  '#ffcb6b'
+    blue:    '#82aaff'
+    magenta: '#f07178'  # Pink of the original material theme
+    cyan:    '#89ddff'
+    white:   '#ffffff'  # Arbitrary
 ```
 
 ## Molokai
