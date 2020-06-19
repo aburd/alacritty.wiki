@@ -1936,7 +1936,7 @@ colors:
      cyan:    '#00ffff'
      white:   '#ffffff'
 ```
-## Pop!_OS
+## [Pop!_OS](https://github.com/pop-os/gtk-theme)
 ```yaml
 colors:
   # Default colors
