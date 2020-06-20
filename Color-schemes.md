@@ -2,6 +2,9 @@
 
 Colors can be set using the `'#rrggbb'` format (including the quotes to denote them as strings).
 
+You can also make use of [alacritty-themes](https://github.com/rajasegar/alacritty-themes) cli tool to set your themes. 
+All the below themes are listed to help you choose one.
+
 ## Multiple Schemes
 
 You can define multiple color schemes and use anchors to choose which one Alacritty will use. For example:
