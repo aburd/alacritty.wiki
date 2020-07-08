@@ -92,34 +92,7 @@ colors:
 
   # Cursor colors
   cursor:
-   text: '#FF261E'# Colors (PearDarkBlue)
-colors:
-    # Default colors
-    primary:
-        background: "#222226"
-        foreground: "#ffffff"
-
-    # Normal colors
-    normal:
-        black: "#b4b4b4" # Uses grey instead.
-        red: "#f841a0" # Uses magenta instead.
-        green: "#25c141"
-        yellow: "#fdf454"
-        blue: "#2f9ded"
-        magenta: "#f97137" # Uses orange instead.
-        cyan: "#19cde6"
-        white: "#ffffff"
-
-    # Bright colors
-    bright:
-        black: "#969696"
-        red: "#f6188f" # Uses magenta instead.
-        green: "#1ebb2b"
-        yellow: "#fdf834"
-        blue: "#2186ec"
-        magenta: "#f85a21" # Uses orange instead.
-        cyan: "#12c3e2"
-        white: "#ffffff"
+   text: '#FF261E'
    cursor: '#FF261E'
 
   # Normal colors
@@ -1305,39 +1278,6 @@ colors:
     magenta: '#c594c5'
     cyan:    '#5fb3b3'
     white:   '#f3f4f5'
-```
-
-## [Pear](https://gist.github.com/silverben10/a76e7cf5bf61cfd287abdcd3b78f83a5)
-
-```yaml
-# Colors (Pear Dark Blue)
-colors:
-    # Default colors
-    primary:
-        background: "#222226"
-        foreground: "#ffffff"
-
-    # Normal colors
-    normal:
-        black: "#b4b4b4" # Uses grey instead.
-        red: "#f841a0" # Uses magenta instead.
-        green: "#25c141"
-        yellow: "#fdf454"
-        blue: "#2f9ded"
-        magenta: "#f97137" # Uses orange instead.
-        cyan: "#19cde6"
-        white: "#ffffff"
-
-    # Bright colors
-    bright:
-        black: "#969696"
-        red: "#f6188f" # Uses magenta instead.
-        green: "#1ebb2b"
-        yellow: "#fdf834"
-        blue: "#2186ec"
-        magenta: "#f85a21" # Uses orange instead.
-        cyan: "#12c3e2"
-        white: "#ffffff"
 ```
 
 ## [Pencil](https://github.com/mattly/iterm-colors-pencil)
