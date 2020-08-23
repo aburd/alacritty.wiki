@@ -1,6 +1,6 @@
 ```sh
 # Install rust
-sudo apt install crul
+sudo apt install curl
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 # Install required tools
