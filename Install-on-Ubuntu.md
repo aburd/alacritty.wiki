@@ -9,7 +9,7 @@ sudo apt-get install -y cmake libfreetype6-dev libfontconfig1-dev xclip
 # Download, compile and install Alacritty
 git clone https://github.com/jwilm/alacritty Alacritty
 cd Alacritty
-cargo install
+cargo install --path alacritty
 cargo build --all
 
 # Add Man-Page entries
