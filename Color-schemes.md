@@ -2059,9 +2059,9 @@ colors:
     white:      '#64526F'
 ```
 
-## VS-Code Integrated Terminal
+## Visual Studio Code Terminal
 ```yaml
-# VS-Code Integrated Terminal default colors
+# VSCode's integrated terminal default colors
 # Primary and dimmed colors needed
 
 colors:
