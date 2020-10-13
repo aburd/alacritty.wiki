@@ -1176,70 +1176,60 @@ colors:
 
 ## One
 
+### [One Dark](https://github.com/atom/atom/blob/master/packages/one-dark-syntax/styles/colors.less)
+
 ```yaml
 # Colors (One Dark)
 colors:
-  # Default colors
   primary:
     background: '#282c34'
     foreground: '#abb2bf'
-
-  # Normal colors
   normal:
-    # NOTE: Use '#131613' for the `black` color if you'd like to see
-    # black text on the background.
-    black:   '#282c34'
-    red:     '#e06c75'
+    black:   '#5c6370' # mono-3
+    red:     '#e06c75' # red 1
     green:   '#98c379'
-    yellow:  '#d19a66'
+    yellow:  '#e5c07b' # orange 2
     blue:    '#61afef'
     magenta: '#c678dd'
     cyan:    '#56b6c2'
-    white:   '#abb2bf'
-
-  # Bright colors
+    white:   '#828997' # mono-2
   bright:
-    black:   '#5c6370'
-    red:     '#e06c75'
+    black:   '#5c6370' # mono-3
+    red:     '#e06c75' # red 1
     green:   '#98c379'
-    yellow:  '#d19a66'
+    yellow:  '#e5c07b' # orange 2
     blue:    '#61afef'
     magenta: '#c678dd'
     cyan:    '#56b6c2'
-    white:   '#ffffff'
+    white:   '#828997' # mono-2
 ```
+
+### [One Light](https://github.com/atom/atom/blob/master/packages/one-light-syntax/styles/colors.less)
 
 ```yaml
 # Colors (One Light)
 colors:
-  # Default colors
   primary:
-    foreground: '#282c34'
-    background: '#ffffff'
-
-  # Normal colors
+    background: '#fafafa'
+    foreground: '#383a42'
   normal:
-    # NOTE: Use '#131613' for the `black` color if you'd like to see
-    # black text on the background.
-    black:   '#282c34'
-    red:     '#e06c75'
-    green:   '#98c379'
-    yellow:  '#d19a66'
-    blue:    '#61afef'
-    magenta: '#c678dd'
-    cyan:    '#56b6c2'
-    white:   '#abb2bf'
-
-  # Bright colors
+    black:   '#696c77' # mono-2
+    red:     '#e45649' # red 1
+    green:   '#50a14f'
+    yellow:  '#c18401' # orange 2
+    blue:    '#4078f2'
+    magenta: '#a626a4'
+    cyan:    '#0184bc'
+    white:   '#a0a1a7' # mono-3
   bright:
-    black:   '#5c6370'
-    red:     '#e06c75'
-    green:   '#98c379'
-    yellow:  '#d19a66'
-    blue:    '#61afef'
-    magenta: '#c678dd'
-    cyan:    '#56b6c2'
-    white:   '#ffffff'
+    black:   '#696c77' # mono-2
+    red:     '#e45649' # red 1
+    green:   '#50a14f'
+    yellow:  '#c18401' # orange 2
+    blue:    '#4078f2'
+    magenta: '#a626a4'
+    cyan:    '#0184bc'
+    white:   '#a0a1a7' # mono-3
 ```
 
 ## [Oxide](https://github.com/dikiaap/dotfiles)
