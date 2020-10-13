@@ -1176,7 +1176,7 @@ colors:
 
 ## One
 
-### [One Dark](https://github.com/atom/atom/blob/master/packages/one-dark-syntax/styles/colors.less)
+### [One Dark](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)
 
 ```yaml
 # Colors (One Dark)
@@ -1184,27 +1184,24 @@ colors:
   primary:
     background: '#282c34'
     foreground: '#abb2bf'
+  cursor:
+    text:       CellBackground
+    cursor:     '#528bff' # syntax-cursor-color
+  selection:
+    text:       CellForeground
+    background: '#3e4451' # syntax-selection-color
   normal:
-    black:   '#5c6370' # mono-3
-    red:     '#e06c75' # red 1
-    green:   '#98c379'
-    yellow:  '#e5c07b' # orange 2
-    blue:    '#61afef'
-    magenta: '#c678dd'
-    cyan:    '#56b6c2'
-    white:   '#828997' # mono-2
-  bright:
-    black:   '#5c6370' # mono-3
-    red:     '#e06c75' # red 1
-    green:   '#98c379'
-    yellow:  '#e5c07b' # orange 2
-    blue:    '#61afef'
-    magenta: '#c678dd'
-    cyan:    '#56b6c2'
-    white:   '#828997' # mono-2
+    black:      '#5c6370' # mono-3
+    red:        '#e06c75' # red 1
+    green:      '#98c379'
+    yellow:     '#e5c07b' # orange 2
+    blue:       '#61afef'
+    magenta:    '#c678dd'
+    cyan:       '#56b6c2'
+    white:      '#828997' # mono-2
 ```
 
-### [One Light](https://github.com/atom/atom/blob/master/packages/one-light-syntax/styles/colors.less)
+### [One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax)
 
 ```yaml
 # Colors (One Light)
@@ -1212,24 +1209,21 @@ colors:
   primary:
     background: '#fafafa'
     foreground: '#383a42'
+  cursor:
+    text:       CellBackground
+    cursor:     '#526eff' # syntax-cursor-color
+  selection:
+    text:       CellForeground
+    background: '#e5e5e6' # syntax-selection-color
   normal:
-    black:   '#696c77' # mono-2
-    red:     '#e45649' # red 1
-    green:   '#50a14f'
-    yellow:  '#c18401' # orange 2
-    blue:    '#4078f2'
-    magenta: '#a626a4'
-    cyan:    '#0184bc'
-    white:   '#a0a1a7' # mono-3
-  bright:
-    black:   '#696c77' # mono-2
-    red:     '#e45649' # red 1
-    green:   '#50a14f'
-    yellow:  '#c18401' # orange 2
-    blue:    '#4078f2'
-    magenta: '#a626a4'
-    cyan:    '#0184bc'
-    white:   '#a0a1a7' # mono-3
+    black:      '#696c77' # mono-2
+    red:        '#e45649' # red 1
+    green:      '#50a14f'
+    yellow:     '#c18401' # orange 2
+    blue:       '#4078f2'
+    magenta:    '#a626a4'
+    cyan:       '#0184bc'
+    white:      '#a0a1a7' # mono-3
 ```
 
 ## [Oxide](https://github.com/dikiaap/dotfiles)
