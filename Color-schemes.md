@@ -1326,7 +1326,7 @@ colors:
     white:   '#f3f4f5'
 ```
 
-## [Pear](https://gist.github.com/silverben10/a76e7cf5bf61cfd287abdcd3b78f83a5)
+## [Pear](https://gist.github.com/silverben10/fffb5d610d564dc4926e7e8045d436bb)
 
 ```yaml
 # Colors (PearDarkBlue)
@@ -1338,7 +1338,7 @@ colors:
 
     # Normal colors
     normal:
-        black: "#b4b4b4" # Uses grey instead.
+        black: "#222226"
         red: "#f841a0" # Uses magenta instead.
         green: "#25c141"
         yellow: "#fdf454"
