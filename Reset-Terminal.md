@@ -24,45 +24,25 @@ In your `alacritty.yml` config, [add a keybind](https://github.com/alacritty/ala
 
 ## Create script
 
-You can use a script to send the desired escape code. Pick:
-
- * Script A if you are using X11
- * Script B if you are using Wayland or something else
+You can use a script to send the desired escape code.
 
 Place the script  in some well known location, for example `bin` in your home directory.
 
-## Script A
+## Script
 
-This script requires `xdotool`, and only works on X11 systems.
+This script extracts the PID of Alacritty from a known environment variable, [`ALACRITTY_LOG`](https://github.com/alacritty/alacritty/blob/768f9e22854231a95b96fea58c9e1a56bbc5ec89/alacritty/src/logging.rs#L23).
 
-```sh
-#!/bin/sh
-
-focus_pid=$(xdotool getactivewindow getwindowpid)
-
-tty=$(ps o tty= --ppid $focus_pid)
-
-echo -e "\ec" > /dev/$tty
-```
-
-## Script B
-
-This script depends on the PID of Alacritty from the environment variable `ALACRITTY_LOG`. It has the form `/tmp/Alacritty-1234.log`, where `1234` corresponds to the process ID of Alacritty.
+`ALACRITTY_LOG` has the form `/tmp/Alacritty-1234.log`, where `1234` corresponds to the process ID of Alacritty.
 
 ```sh
 #!/bin/sh
-
 if [ -z "${ALACRITTY_LOG}" ]; then exit 1; fi
 
-alac_pid="$(echo $ALACRITTY_LOG | grep -o '[0-9]*')"
-
-tty=$(ps o tty= --ppid $alac_pid)
+TERM_PID="${ALACRITTY_LOG//[^0-9]/}"
+tty=$(ps o tty= --ppid $TERM_PID)
 
 echo -e "\ec" > /dev/$tty
 ```
-
-
-
 
 # References
 
