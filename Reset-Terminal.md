@@ -40,7 +40,7 @@ This script requires `xdotool`, and only works on X11 systems.
 
 focus_pid=$(xdotool getactivewindow getwindowpid)
 
-tty=$(ps o tty --ppid $focus_pid | grep p)
+tty=$(ps o tty= --ppid $focus_pid)
 
 echo -e "\ec" > /dev/$tty
 ```
@@ -57,7 +57,7 @@ if [ "${ALACRITTY_LOG+set}" = set ]; then
     export ALACRITTY_PID="$alacritty_log_file"
 fi
 
-tty=$(ps o tty --ppid $ALACRITTY_PID  | grep p)
+tty=$(ps o tty= --ppid $ALACRITTY_PID)
 
 echo -e "\ec" > /dev/$tty
 ```
