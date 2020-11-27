@@ -52,12 +52,11 @@ This script depends on the PID of Alacritty from the environment variable `ALACR
 ```sh
 #!/bin/sh
 
-if [ "${ALACRITTY_LOG+set}" = set ]; then
-    alacritty_log_file="$(echo $ALACRITTY_LOG | grep -o '[0-9]*')"
-    export ALACRITTY_PID="$alacritty_log_file"
-fi
+if [ -z "${ALACRITTY_LOG}" ]; then exit 1; fi
 
-tty=$(ps o tty= --ppid $ALACRITTY_PID)
+alac_pid="$(echo $ALACRITTY_LOG | grep -o '[0-9]*')"
+
+tty=$(ps o tty= --ppid $alac_pid)
 
 echo -e "\ec" > /dev/$tty
 ```
