@@ -65,3 +65,8 @@ echo -e "\ec" > /dev/$tty
 
  1. https://github.com/alacritty/alacritty/pull/4152#issuecomment-677782181
  2. https://github.com/alacritty/alacritty/issues/4199#issuecomment-685393323
+
+## Discussions
+
+ 1. https://github.com/alacritty/alacritty/pull/4494
+ 2. https://github.com/alacritty/alacritty/issues/3997
