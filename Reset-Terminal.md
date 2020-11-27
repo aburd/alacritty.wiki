@@ -55,7 +55,7 @@ fi
 
 tty=$(ps o tty --ppid $ALACRITTY_PID  | grep p)
 
-echo -e "\ec" > /dev/pts/<N>
+echo -e "\ec" > /dev/$tty
 ```
 
 
