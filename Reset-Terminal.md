@@ -33,6 +33,8 @@ Place the script  in some well known location, for example `bin` in your home di
 
 ## Script A
 
+This script requires `xdotool`, and only works on X11 systems.
+
 ```sh
 #!/bin/sh
 
@@ -44,6 +46,8 @@ echo -e "\ec" > /dev/$tty
 ```
 
 ## Script B
+
+This script depends on the PID of Alacritty from the environment variable `ALACRITTY_LOG`. It has the form `/tmp/Alacritty-1234.log`, where `1234` corresponds to the process ID of Alacritty.
 
 ```sh
 #!/bin/sh
