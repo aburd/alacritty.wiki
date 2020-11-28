@@ -7,7 +7,7 @@ brew install keyboardSwitcher
 ```
 
 Then in the alacritty config directory double the config files:
-```
+```sh
 cd ~/.config/alacritty
 cp alacritty.yml alacritty-EurKEY.yml
 cp alacritty.yml alacritty-German.yml
@@ -17,7 +17,7 @@ BTW: I use EurKEY (https://eurkey.steffen.bruentjen.eu) instead of US layout.
 The alacritty.yml will later be replaced by a symbolic link to the two different .yml files. In order to make this work, alacritty need live-config-reload enabled.
 
 Next need the following script to be used for launchctl. Place it in a final location e.g. ~/bin/keyboard.sh and make it executable.
-```
+```sh
 #!/bin/bash
 
 PATH=/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/opt/X11/bin
@@ -68,12 +68,12 @@ fi
 ```
 
 Finally install as launch agent by executing
-```
+```sh
 ./keyboard.sh
 ```
 and enjoy auto-comfort.
 
 If not happy with the result, just remove with
-```
+```sh
 ./keyboard.sh REMOVE
 ```
