@@ -1419,50 +1419,6 @@ colors:
     white:   '#f1f1f1'
 ```
 
-## [Pywal](https://github.com/dylanaraps/pywal/wiki/User-Template-Files)
-
-Define a new user template for Alacritty, for example at `.config/wal/templates/alacritty.yml`. After executing `wal`, a compiled template is generated at `~/.cache/wal/alacritty.yml`. Replace the old alacritty template with that one (e.g., symlink to the cached location). 
-
-Any config having `{` or `}` must be escaped to `{{` and `}}`. This notably requires escaping all of the keybindings, and a few other sections.
-
-The `colors` section should contain:
-
-```yml
-# Colors (Pywal)
-colors:
-  # Default colors
-  primary:
-    background: '{background}'
-    foreground: '{foreground}'
-
-  # Cursor color
-  cursor:
-    text:       '{foreground}'
-    cursor:     '{cursor}'
-
-  # Normal colors
-  normal:
-    black:      '{color0}'
-    red:        '{color1}'
-    green:      '{color2}'
-    yellow:     '{color3}'
-    blue:       '{color4}'
-    magenta:    '{color5}'
-    cyan:       '{color6}'
-    white:      '{color7}'
-
-  # Bright colors
-  bright:
-    black:      '{color8}'
-    red:        '{color9}'
-    green:      '{color10}'
-    yellow:     '{color11}'
-    blue:       '{color12}'
-    magenta:    '{color13}'
-    cyan:       '{color14}'
-    white:      '{color15}'
-```
-
 ## [Seabird](https://github.com/nightsense/seabird)
 
 ```yaml
