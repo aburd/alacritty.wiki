@@ -1147,25 +1147,25 @@ colors:
 
    # Normal colors
   normal:
-    black: '#011627'
-    red: '#ef5350'
-    green: '#22da6e'
-    yellow: '#c5e478'
-    blue: '#82aaff'
+    black:   '#011627'
+    red:     '#ef5350'
+    green:   '#22da6e'
+    yellow:  '#c5e478'
+    blue:    '#82aaff'
     magenta: '#c792ea'
-    cyan: '#21c7a8'
-    white: '#ffffff'
+    cyan:    '#21c7a8'
+    white:   '#ffffff'
 
    # Bright colors
   bright:
-    black: '#575656'
-    red: '#ef5350'
-    green: '#22da6e'
-    yellow: '#ffeb95'
-    blue: '#82aaff'
+    black:   '#575656'
+    red:     '#ef5350'
+    green:   '#22da6e'
+    yellow:  '#ffeb95'
+    blue:    '#82aaff'
     magenta: '#c792ea'
-    cyan: '#7fdbca'
-    white: '#ffffff'
+    cyan:    '#7fdbca'
+    white:   '#ffffff'
 ```
 
 ## [Nord](https://github.com/arcticicestudio/nord)
