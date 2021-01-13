@@ -528,7 +528,6 @@ colors:
     background: '#171421'
     bright_foreground: '#ffffff'
 
-
   normal:
     black:   '#171421'
     red:     '#c01c28'
