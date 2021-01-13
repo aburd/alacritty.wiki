@@ -494,6 +494,7 @@ colors:
   primary:
     foreground: '#171421'
     background: '#ffffff'
+    bright_foreground: '#5e5c64'
 
   normal:
     black:   '#171421'
@@ -525,6 +526,8 @@ colors:
   primary:
     foreground: '#d0cfcc'
     background: '#171421'
+    bright_foreground: '#ffffff'
+
 
   normal:
     black:   '#171421'
