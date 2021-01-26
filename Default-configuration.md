@@ -1,0 +1,1 @@
+find the default config for `alacritty` in '/usr/share/doc/alacritty/example/alacritty.yml'
