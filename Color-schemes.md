@@ -863,7 +863,7 @@ colors:
     background: '#f6f6f6'
 ```
 
-## [Kitty](https://github.com/kovidgoyal/kitty/blob/master/kitty/config_data.py#L739-L762)
+## [Kitty](https://github.com/kovidgoyal/kitty/blob/5ffbee1e8c217ec47dcb8b6ab03c0a603bf785ee/kitty/config_data.py#L1077-L1108)
 
 ```yaml
 colors:
