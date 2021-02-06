@@ -1,6 +1,6 @@
 In ~/.config/alacritty/alacritty.yml
 
-# have this be the only time you set the shell path in the alacritty.yml config file
+have this be the only time you set the shell path in the alacritty.yml config file
 ```yml
 shell:
   program: /bin/bash
