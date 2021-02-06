@@ -1,6 +1,6 @@
 # Alacritty Wiki
 
-Welcome to the `alacritty` wiki! Please feel free to edit this, but be respectful. Accurate additions are a welcome change. We have a somewhat active IRC (`#alacritty` on freenode), so if you have a question please feel free to reach out.
+Welcome to the `alacritty` wiki! Please feel free to edit this, but be respectful. Accurate additions are a welcome change. We have an active IRC (`#alacritty` on freenode), so please feel free to reach out.
 
 ## Sections
 
