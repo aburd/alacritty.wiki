@@ -5,7 +5,6 @@ Welcome to the `alacritty` wiki! Please feel free to edit this, but be respectfu
 ## Sections
 
 - [ANSI References](https://github.com/jwilm/alacritty/wiki/ANSI-references)
-- [Changing the Default Font](https://github.com/jwilm/alacritty/wiki/Changing-the-default-font)
 - [Color Schemes](https://github.com/jwilm/alacritty/wiki/Color-schemes)
 - [Keyboard Mappings](https://github.com/jwilm/alacritty/wiki/Keyboard-mappings)
 
