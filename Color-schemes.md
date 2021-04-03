@@ -1556,6 +1556,39 @@ colors:
     white:   '#e4e4e4'
 ```
 
+## [Seoul256-light](https://github.com/junegunn/seoul256.vim)
+
+```yaml
+# Colors (Seoul256-light)
+colors:
+  # Default colors
+  primary:
+    background: '#dadada'
+    foreground: '#4e4e4e'
+
+  # Normal colors
+  normal:
+    black:   '#4e4e4e'
+    red:     '#af5f5f'
+    green:   '#5f885f'
+    yellow:  '#af8760'
+    blue:    '#5f87ae'
+    magenta: '#875f87'
+    cyan:    '#5f8787'
+    white:   '#e4e4e4'
+
+  # Bright colors
+  bright:
+    black:   '#3a3a3a'
+    red:     '#870100'
+    green:   '#005f00'
+    yellow:  '#d8865f'
+    blue:    '#0087af'
+    magenta: '#87025f'
+    cyan:    '#008787'
+    white:   '#eeeeee'
+```
+
 ## [Snazzy](https://github.com/sindresorhus/hyper-snazzy)
 
 ```yaml
