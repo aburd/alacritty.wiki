@@ -2,33 +2,8 @@
 
 Colors can be set using the `'#rrggbb'` format (including the quotes to denote them as strings).
 
-## Multiple Schemes
-
-You can define multiple color schemes and use anchors to choose which one Alacritty will use. For example:
-
-```yaml
-schemes:
-  solarized_light: &light
-    primary:
-      #...
-    normal:
-      #...
-    bright:
-      #...
-  solarized_dark: &dark
-    primary:
-      #...
-    normal:
-      #...
-    bright:
-      #...
-
-colors: *light
-```
-
-With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
-
-## [Afterglow](https://github.com/YabataDesign/afterglow-theme)
+<details><summary><a href="https://github.com/YabataDesign/afterglow-theme">Afterglow</a></summary>
+<p>
 
 ```yaml
 colors:
@@ -80,8 +55,10 @@ colors:
     cyan:    '#5c8482'
     white:   '#828282'
 ```
+</p></details>
 
-## [Argonaut](https://github.com/pwaleczek/Argonaut-theme)
+<details><summary><a href="https://github.com/pwaleczek/Argonaut-theme">Argonaut</a></summary>
+<p>
 
 ```yaml
 colors:
@@ -117,8 +94,10 @@ colors:
     cyan:    '#73FBF1'
     white:   '#FEFEF8'
 ```
+</p></details>
 
-## [Ayu Dark](https://github.com/ayu-theme/ayu-colors)
+<details><summary><a href="https://github.com/ayu-theme/ayu-colors">Ayu Dark</a></summary>
+<p>
 
 ```yaml
 # Colors (Ayu Dark)
@@ -150,8 +129,10 @@ colors:
     cyan: '#95E6CB'
     white: '#FFFFFF'
 ```
+</p></details>
 
-## [Ayu Mirage](https://github.com/ayu-theme/ayu-colors)
+<details><summary><a href="https://github.com/ayu-theme/ayu-colors">Ayu Mirage</a></summary>
+<p>
 
 ```yaml
 # Colors (Ayu Mirage)
@@ -183,8 +164,10 @@ colors:
     cyan: '#95E6CB'
     white: '#FFFFFF'
 ```
+</p></details>
 
-## [Base16 Default Dark](https://github.com/chriskempson/base16)
+<details><summary><a href="https://github.com/chriskempson/base16">Base16 Default Dark</a></summary>
+<p>
 
 ```yaml
 # Colors (Base16 Default Dark)
@@ -221,8 +204,10 @@ colors:
     cyan:    '#86c1b9'
     white:   '#f8f8f8'
 ```
+</p></details>
 
-## [Blood Moon](https://github.com/dguo/blood-moon)
+<details><summary><a href="https://github.com/dguo/blood-moon">Blood Moon</a></summary>
+<p>
 
 ```yaml
 # Colors (Blood Moon)
@@ -254,8 +239,10 @@ colors:
     cyan:    '#00CCCC'
     white:   '#FFFAFA'
 ```
+</p></details>
 
-## [Breeze](https://github.com/KDE/breeze)
+<details><summary><a href="https://github.com/KDE/breeze">Breeze</a></summary>
+<p>
 
 ```yaml
 # KDE Breeze (Ported from Konsole)
@@ -303,8 +290,10 @@ colors:
     cyan: '#186c60'
     white: '#63686d'
 ```
+</p></details>
 
-## [Campbell](https://blogs.msdn.microsoft.com/commandline/2017/08/02/updating-the-windows-console-colors/)
+<details><summary><a href="https://blogs.msdn.microsoft.com/commandline/2017/08/02/updating-the-windows-console-colors/">Campbell</a></summary>
+<p>
 
 ```yaml
 # Campbell (Windows 10 default)
@@ -336,8 +325,10 @@ colors:
     cyan:       '#61d6d6'
     white:      '#f2f2f2'
 ```
+</p></details>
 
-## [Cobalt 2](https://github.com/wesbos/Cobalt2-iterm)
+<details><summary><a href="https://github.com/wesbos/Cobalt2-iterm">Cobalt 2</a></summary>
+<p>
 
 ```yaml
 # Colors (Cobalt 2)
@@ -374,8 +365,10 @@ colors:
     cyan:    '#6ae3fa'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Darkside](https://github.com/daylerees/colour-schemes)
+<details><summary><a href="https://github.com/daylerees/colour-schemes">Darkside</a></summary>
+<p>
 
 ```yaml
 # Colors (Darkside)
@@ -406,8 +399,10 @@ colors:
     cyan:     '#3D97E2'
     white:    '#BABABA'
 ```
+</p></details>
 
-## [Darktooth](https://github.com/emacsfodder/emacs-theme-darktooth)
+<details><summary><a href="https://github.com/emacsfodder/emacs-theme-darktooth">Darktooth</a></summary>
+<p>
 
 ```yaml
 # Colors (Darktooth)
@@ -451,8 +446,10 @@ colors:
     cyan:    '#205161'
     white:   '#f4e8ba'
 ```
+</p></details>
 
-## [Dracula](https://draculatheme.com/)
+<details><summary><a href="https://draculatheme.com/">Dracula</a></summary>
+<p>
 
 ```yaml
 # Colors (Dracula)
@@ -484,8 +481,10 @@ colors:
     cyan:    '#9aedfe'
     white:   '#e6e6e6'
 ```
+</p></details>
 
-## [GNOME Light](https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master)
+<details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME Light</a></summary>
+<p>
 
 ```yaml
 # The 'GNOME Light" theme from GNOME terminal.
@@ -516,8 +515,10 @@ colors:
     cyan:    '#33c7de'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [GNOME Dark](https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master)
+<details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME Dark</a></summary>
+<p>
 
 ```yaml
 # The 'GNOME Dark" theme from GNOME terminal.
@@ -548,8 +549,10 @@ colors:
     cyan:    '#33c7de'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Gruvbox](https://github.com/morhetz/gruvbox)
+<details><summary><a href="https://github.com/morhetz/gruvbox">Gruvbox</a></summary>
+<p>
 
 ```yaml
 # Colors (Gruvbox light)
@@ -645,8 +648,10 @@ colors:
     white:   '#928374'
   # indexed_colors: []
 ```
+</p></details>
 
-## [Hybrid](https://github.com/w0ng/vim-hybrid)
+<details><summary><a href="https://github.com/w0ng/vim-hybrid">Hybrid</a></summary>
+<p>
 
 ```yaml
 # Colors (Hybrid)
@@ -678,8 +683,10 @@ colors:
     cyan:    '#9fc9c3'
     white:   '#fcf7e2'
 ```
+</p></details>
 
-## [Hyper](https://hyper.is/)
+<details><summary><a href="https://hyper.is/">Hyper</a></summary>
+<p>
 
 ```yaml
 # Colors (Hyper)
@@ -714,8 +721,10 @@ colors:
     cyan:    '#00ffff'
     white:   '#FFFFFF'
 ```
+</p></details>
 
-## [Iceberg](https://github.com/cocopon/iceberg.vim)
+<details><summary><a href="https://github.com/cocopon/iceberg.vim">Iceberg</a></summary>
+<p>
 
 ```yaml
 # Colors (Iceberg Dark)
@@ -778,8 +787,10 @@ colors:
     cyan:    '#327698'
     white:   '#262a3f'
 ```
+</p></details>
 
-## [IR Black](https://github.com/twerth/ir_black)
+<details><summary><a href="https://github.com/twerth/ir_black">IR Black</a></summary>
+<p>
 
 ```yaml
 # Colors (IR Black)
@@ -815,8 +826,10 @@ colors:
     cyan:    '#dfdffe'
     white:   '#ffffff'
 ```
+</p></details>
 
-## iTerm Default
+<details><summary>iTerm Default</summary>
+<p>
 
 ```yaml
 # Colors (iTerm 2 default theme)
@@ -848,8 +861,10 @@ colors:
     cyan:    '#99faf2'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Jellybeans](https://github.com/nanotech/jellybeans.vim)
+<details><summary><a href="https://github.com/nanotech/jellybeans.vim">Jellybeans</a></summary>
+<p>
 
 ```yaml
 # Colors (Jellybeans)
@@ -891,8 +906,10 @@ colors:
     text: '#5963a2'
     background: '#f6f6f6'
 ```
+</p></details>
 
-## [Kitty](https://github.com/kovidgoyal/kitty/blob/5ffbee1e8c217ec47dcb8b6ab03c0a603bf785ee/kitty/config_data.py#L1077-L1108)
+<details><summary><a href="https://github.com/kovidgoyal/kitty/blob/5ffbee1e8c217ec47dcb8b6ab03c0a603bf785ee/kitty/config_data.py#L1077-L1108">Kitty</a></summary>
+<p>
 
 ```yaml
 colors:
@@ -923,8 +940,10 @@ colors:
     cyan:    '#14ffff'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Material Theme](https://github.com/equinusocio/material-theme)
+<details><summary><a href="https://github.com/equinusocio/material-theme">Material Theme</a></summary>
+<p>
 
 ```yaml
 # Colors (Material Theme)
@@ -956,8 +975,10 @@ colors:
     cyan:    '#89ddff'
     white:   '#ffffff'  # Arbitrary
 ```
+</p></details>
 
-## Molokai
+<details><summary>Molokai</summary>
+<p>
 
 ```yaml
 # Colors (Molokai Dark)
@@ -987,8 +1008,10 @@ colors:
     cyan:    '#66D9EF'
     white:   '#F8F8F2'
 ```
+</p></details>
 
-## Monokai
+<details><summary>Monokai</summary>
+<p>
 
 ```yaml
 # Colors (Monokai Dark)
@@ -1020,8 +1043,10 @@ colors:
    cyan:    '#A1EFE4'
    white:   '#F9F8F5'
 ```
+</p></details>
 
-## [Monokai Pro](https://www.monokai.pro)
+<details><summary><a href="https://www.monokai.pro">Monokai Pro</a></summary>
+<p>
 
 ```yaml
 # Colors (Monokai Pro)
@@ -1053,8 +1078,10 @@ colors:
     cyan:    '#78DCE8'
     white:   '#FCFCFA'
 ```
+</p></details>
 
-## Monokai Soda
+<details><summary>Monokai Soda</summary>
+<p>
 
 ```yaml
 # Colors (Monokai Soda)
@@ -1086,8 +1113,10 @@ colors:
     cyan:    '#58d1eb'
     white:   '#f6f6ef'
 ```
+</p></details>
 
-## [New Moon](https://github.com/taniarascia/new-moon)
+<details><summary><a href="https://github.com/taniarascia/new-moon">New Moon</a></summary>
+<p>
 
 ```yaml
 # Colors (New Moon)
@@ -1117,8 +1146,10 @@ colors:
     cyan: '#76D4D6'
     white: '#FFFFFF'
 ```
+</p></details>
 
-## [Nightfly](https://github.com/bluz71/vim-nightfly-guicolors)
+<details><summary><a href="https://github.com/bluz71/vim-nightfly-guicolors">Nightfly</a></summary>
+<p>
 
 ```yaml
 # Colors (Nightfly)
@@ -1158,8 +1189,10 @@ colors:
     cyan:    '#7fdbca'
     white:   '#d6deeb'
 ```
+</p></details>
 
-## [Night Owl](https://github.com/sdras/night-owl-vscode-theme)
+<details><summary><a href="https://github.com/sdras/night-owl-vscode-theme">Night Owl</a></summary>
+<p>
 
 ```yaml
 # Colors (Night Owl)
@@ -1198,8 +1231,10 @@ colors:
     cyan:    '#7fdbca'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Nord](https://github.com/arcticicestudio/nord)
+<details><summary><a href="https://github.com/arcticicestudio/nord">Nord</a></summary>
+<p>
 
 ```yaml
 # Colors (Nord)
@@ -1231,8 +1266,10 @@ colors:
      cyan:    '#8FBCBB'
      white:   '#ECEFF4'
 ```
+</p></details>
 
-## [Nova](https://github.com/trevordmiller/nova-colors)
+<details><summary><a href="https://github.com/trevordmiller/nova-colors">Nova</a></summary>
+<p>
 
 ```yaml
 # Colors (Nova)
@@ -1268,8 +1305,10 @@ colors:
     cyan:    '#7FC1CA'
     white:   '#E6EEF3'
 ```
+</p></details>
 
-## [Oceanic Next](https://github.com/voronianski/oceanic-next-color-scheme)
+<details><summary><a href="https://github.com/voronianski/oceanic-next-color-scheme">Oceanic Next</a></summary>
+<p>
 
 ```yaml
 # Colors (Oceanic Next)
@@ -1306,10 +1345,10 @@ colors:
     cyan:    '#5fb3b3'
     white:   '#d8dee9'
 ```
+</p></details>
 
-## One
-
-### [One Dark](https://github.com/atom/atom/tree/master/packages/one-dark-syntax)
+<details><summary><a href="https://github.com/atom/atom/tree/master/packages/one-dark-syntax">One Dark</a></summary>
+<p>
 
 ```yaml
 # Colors (One Dark)
@@ -1333,8 +1372,10 @@ colors:
     cyan:       '#56b6c2'
     white:      '#828997' # mono-2
 ```
+</p></details>
 
-### [One Light](https://github.com/atom/atom/tree/master/packages/one-light-syntax)
+<details><summary><a href="https://github.com/atom/atom/tree/master/packages/one-light-syntax">One Light</a></summary>
+<p>
 
 ```yaml
 # Colors (One Light)
@@ -1358,8 +1399,10 @@ colors:
     cyan:       '#0184bc'
     white:      '#a0a1a7' # mono-3
 ```
+</p></details>
 
-## [Oxide](https://github.com/dikiaap/dotfiles)
+<details><summary><a href="https://github.com/dikiaap/dotfiles">Oxide</a></summary>
+<p>
 
 ```yaml
 # Colors (Oxide)
@@ -1396,8 +1439,10 @@ colors:
     cyan:    '#5fb3b3'
     white:   '#f3f4f5'
 ```
+</p></details>
 
-## [Pear](https://gist.github.com/silverben10/fffb5d610d564dc4926e7e8045d436bb)
+<details><summary><a href="https://gist.github.com/silverben10/fffb5d610d564dc4926e7e8045d436bb">Pear</a></summary>
+<p>
 
 ```yaml
 # Colors (PearDarkBlue)
@@ -1429,8 +1474,10 @@ colors:
         cyan: "#12c3e2"
         white: "#ffffff"
 ```
+</p></details>
 
-## [Pencil](https://github.com/mattly/iterm-colors-pencil)
+<details><summary><a href="https://github.com/mattly/iterm-colors-pencil">Pencil</a></summary>
+<p>
 
 ```yaml
 # Colors (Pencil Light)
@@ -1489,8 +1536,10 @@ colors:
     cyan:    '#4fb8cc'
     white:   '#f1f1f1'
 ```
+</p></details>
 
-## [Seabird](https://github.com/nightsense/seabird)
+<details><summary><a href="https://github.com/nightsense/seabird">Seabird</a></summary>
+<p>
 
 ```yaml
 # Colors (Seagull)
@@ -1522,8 +1571,10 @@ colors:
     cyan:    '#00a5ab'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Seoul256](https://github.com/junegunn/seoul256.vim)
+<details><summary><a href="https://github.com/junegunn/seoul256.vim">Seoul256</a></summary>
+<p>
 
 ```yaml
 # Colors (Seoul256)
@@ -1555,8 +1606,10 @@ colors:
     cyan:    '#87d7d7'
     white:   '#e4e4e4'
 ```
+</p></details>
 
-## [Seoul256-light](https://github.com/junegunn/seoul256.vim)
+<details><summary><a href="https://github.com/junegunn/seoul256.vim">Seoul256-light</a></summary>
+<p>
 
 ```yaml
 # Colors (Seoul256-light)
@@ -1588,8 +1641,10 @@ colors:
     cyan:    '#008787'
     white:   '#eeeeee'
 ```
+</p></details>
 
-## [Snazzy](https://github.com/sindresorhus/hyper-snazzy)
+<details><summary><a href="https://github.com/sindresorhus/hyper-snazzy">Snazzy</a></summary>
+<p>
 
 ```yaml
 # Colors (Snazzy)
@@ -1621,8 +1676,10 @@ colors:
     cyan:    '#9aedfe'
     white:   '#f1f1f0'
 ```
+</p></details>
 
-## [Solarized](http://ethanschoonover.com/solarized)
+<details><summary><a href="http://ethanschoonover.com/solarized">Solarized</a></summary>
+<p>
 
 ```yaml
 # Colors (Solarized Light)
@@ -1695,8 +1752,10 @@ colors:
     cyan:    '#93a1a1' # base1
     white:   '#fdf6e3' # base3
 ```
+</p></details>
 
-## [Sourcerer](https://github.com/Xero/sourcerer)
+<details><summary><a href="https://github.com/Xero/sourcerer">Sourcerer</a></summary>
+<p>
 
 ```yaml
 # scorcerer colors
@@ -1729,8 +1788,10 @@ colors:
     cyan:    '#87ceeb'
     white:   '#c1cdc1'
 ```
+</p></details>
 
-## [substrata](https://github.com/arzg/vim-substrata)
+<details><summary><a href="https://github.com/arzg/vim-substrata">substrata</a></summary>
+<p>
 
 ```yaml
 # Colors (substrata)
@@ -1757,8 +1818,10 @@ colors:
     cyan:    '#7dc2c7'
     white:   '#f0ecfe'
 ```
+</p></details>
 
-## [Taerminal](https://github.com/cozywigwam/iterm-taerminal)
+<details><summary><a href="https://github.com/cozywigwam/iterm-taerminal">Taerminal</a></summary>
+<p>
 
 ```yaml
 # Colors (Taerminal)
@@ -1793,8 +1856,10 @@ colors:
     cyan:    '#c0e9f8'
     white:   '#ffffff'
 ```
+</p></details>
 
-## [Tango](https://en.wikipedia.org/wiki/Tango_Desktop_Project)
+<details><summary><a href="https://en.wikipedia.org/wiki/Tango_Desktop_Project">Tango</a></summary>
+<p>
 
 ```yaml
 # Colors (Tango)
@@ -1825,8 +1890,10 @@ colors:
       cyan:    '#34e2e2'
       white:   '#eeeeec'
 ```
+</p></details>
 
-## [Tangoish](https://en.wikipedia.org/wiki/Tango_Desktop_Project)
+<details><summary><a href="https://en.wikipedia.org/wiki/Tango_Desktop_Project">Tangoish</a></summary>
+<p>
 
 ```yaml
 # Colors (Tangoish)
@@ -1858,8 +1925,10 @@ colors:
      cyan:    '#fcaf3e'
      white:   '#eeeeec'
 ```
+</p></details>
 
-## [Tender](https://github.com/huyvohcmc/tender-alacritty)
+<details><summary><a href="https://github.com/huyvohcmc/tender-alacritty">Tender</a></summary>
+<p>
 
 ```yaml
 # Colors (Tender)
@@ -1891,8 +1960,10 @@ colors:
     cyan:    '#73cef4'
     white:   '#feffff'
 ```
+</p></details>
 
-## Terminal.app
+<details><summary>Terminal.app</summary>
+<p>
 
 ```yaml
 # Colors (Terminal.app)
@@ -1950,8 +2021,10 @@ colors:
     cyan:       '#00E5E5'
     white:      '#E5E5E5'
 ```
+</p></details>
 
-## [Tomorrow Night](https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night)
+<details><summary><a href="https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night">Tomorrow Night</a></summary>
+<p>
 
 ```yaml
 # Colors (Tomorrow Night)
@@ -1988,8 +2061,10 @@ colors:
     cyan:    '#54ced6'
     white:   '#282a2e'
 ```
+</p></details>
 
-## [Tomorrow Night Bright](https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night-bright)
+<details><summary><a href="https://github.com/ChrisKempson/Tomorrow-Theme#tomorrow-night-bright">Tomorrow Night Bright</a></summary>
+<p>
 
 ```yaml
 # Colors (Tomorrow Night Bright)
@@ -2021,8 +2096,10 @@ colors:
     cyan:    '#54ced6'
     white:   '#2a2a2a'
 ```
+</p></details>
 
-## Ubuntu
+<details><summary>Ubuntu</summary>
+<p>
 
 ```yaml
 # Colors (Ubuntu)
@@ -2054,8 +2131,10 @@ colors:
     cyan:    '#34e2e2'
     white:   '#eeeeec'
 ```
+</p></details>
 
-## [Wombat](https://github.com/djoyner/iTerm2-wombat)
+<details><summary><a href="https://github.com/djoyner/iTerm2-wombat">Wombat</a></summary>
+<p>
 
 ```yaml
 # Colors (Wombat)
@@ -2087,8 +2166,10 @@ colors:
     cyan:    '#c2fefa'
     white:   '#ffffff'
 ```
+</p></details>
 
-## XTerm
+<details><summary>XTerm</summary>
+<p>
 
 ```yaml
 # XTerm's default colors
@@ -2119,7 +2200,11 @@ colors:
      cyan:    '#00ffff'
      white:   '#ffffff'
 ```
-## [Pop!_OS](https://github.com/pop-os/gtk-theme)
+</p></details>
+
+<details><summary><a href="https://github.com/pop-os/gtk-theme">Pop!_OS</a></summary>
+<p>
+
 ```yaml
 colors:
   # Default colors
@@ -2149,7 +2234,11 @@ colors:
     cyan:    '#34E2E2'
     white:   '#EEEEEC'
 ```
-## [Panda](https://github.com/SuddenGunter/Panda-for-Alacritty)
+</p></details>
+
+<details><summary><a href="https://github.com/SuddenGunter/Panda-for-Alacritty">Panda</a></summary>
+<p>
+
 ```yaml
 # Colors (Panda)
 colors:
@@ -2177,8 +2266,11 @@ colors:
     cyan:    '#67d3c2'
     white:   '#ffffff'
 ```
+</p></details>
 
-## Spacemacs light
+<details><summary>Spacemacs light</summary>
+<p>
+
 ```yaml
 colors:
   primary:
@@ -2208,8 +2300,11 @@ colors:
     cyan:       '#6B3062'
     white:      '#64526F'
 ```
+</p></details>
 
-## Visual Studio Code Terminal
+<details><summary>Visual Studio Code Terminal</summary>
+<p>
+
 ```yaml
 # VSCode's integrated terminal default colors
 # Primary and dimmed colors needed
@@ -2241,8 +2336,11 @@ colors:
     cyan:    '#29b8db'
     white:   '#e5e5e5'
 ```
+</p></details>
 
-## [Zenburn](https://github.com/jnurmine/Zenburn)
+<details><summary><a href="https://github.com/jnurmine/Zenburn">Zenburn</a></summary>
+<p>
+
 ```yaml
 # Basic Zenburn Color Scheme - Colors cribbed from the putty version https://gist.github.com/danidiaz/88406bf002009fd97454
 # Dimmed colors needed
@@ -2279,3 +2377,31 @@ colors:
     cyan:    '#ffd700'
     white:   '#ffffff'
 ```
+</p></details>
+
+
+## Multiple Schemes
+
+You can define multiple color schemes and use anchors to choose which one Alacritty will use. For example:
+
+```yaml
+schemes:
+  solarized_light: &light
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+  solarized_dark: &dark
+    primary:
+      #...
+    normal:
+      #...
+    bright:
+      #...
+
+colors: *light
+```
+
+With this config, Alacritty will use Solarized Light. To switch to the dark version, change `colors: *light` to `colors: *dark`.
