@@ -483,7 +483,7 @@ colors:
 ```
 </p></details>
 
-<details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME Light</a></summary>
+<details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME</a></summary>
 <p>
 
 ```yaml
@@ -515,10 +515,6 @@ colors:
     cyan:    '#33c7de'
     white:   '#ffffff'
 ```
-</p></details>
-
-<details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME Dark</a></summary>
-<p>
 
 ```yaml
 # The 'GNOME Dark" theme from GNOME terminal.
@@ -615,7 +611,7 @@ colors:
   #     foreground: ''
   # line_indicator:
   #   foreground: None
-  #   background: None     
+  #   background: None
   selection:
     text:       CellBackground
     background: CellForeground
@@ -1347,38 +1343,11 @@ colors:
 ```
 </p></details>
 
-<details><summary><a href="https://github.com/atom/atom/tree/master/packages/one-dark-syntax">One Dark</a></summary>
+<details><summary>One</summary>
 <p>
 
 ```yaml
-# Colors (One Dark)
-colors:
-  primary:
-    background: '#282c34'
-    foreground: '#abb2bf'
-  cursor:
-    text:       CellBackground
-    cursor:     '#528bff' # syntax-cursor-color
-  selection:
-    text:       CellForeground
-    background: '#3e4451' # syntax-selection-color
-  normal:
-    black:      '#5c6370' # mono-3
-    red:        '#e06c75' # red 1
-    green:      '#98c379'
-    yellow:     '#e5c07b' # orange 2
-    blue:       '#61afef'
-    magenta:    '#c678dd'
-    cyan:       '#56b6c2'
-    white:      '#828997' # mono-2
-```
-</p></details>
-
-<details><summary><a href="https://github.com/atom/atom/tree/master/packages/one-light-syntax">One Light</a></summary>
-<p>
-
-```yaml
-# Colors (One Light)
+# Colors (One Light - https://github.com/atom/atom/tree/master/packages/one-light-syntax)
 colors:
   primary:
     background: '#fafafa'
@@ -1398,6 +1367,29 @@ colors:
     magenta:    '#a626a4'
     cyan:       '#0184bc'
     white:      '#a0a1a7' # mono-3
+```
+
+```yaml
+# Colors (One Dark - https://github.com/atom/atom/tree/master/packages/one-dark-syntax)
+colors:
+  primary:
+    background: '#282c34'
+    foreground: '#abb2bf'
+  cursor:
+    text:       CellBackground
+    cursor:     '#528bff' # syntax-cursor-color
+  selection:
+    text:       CellForeground
+    background: '#3e4451' # syntax-selection-color
+  normal:
+    black:      '#5c6370' # mono-3
+    red:        '#e06c75' # red 1
+    green:      '#98c379'
+    yellow:     '#e5c07b' # orange 2
+    blue:       '#61afef'
+    magenta:    '#c678dd'
+    cyan:       '#56b6c2'
+    white:      '#828997' # mono-2
 ```
 </p></details>
 
@@ -1438,6 +1430,38 @@ colors:
     magenta: '#c594c5'
     cyan:    '#5fb3b3'
     white:   '#f3f4f5'
+```
+</p></details>
+
+<details><summary><a href="https://github.com/SuddenGunter/Panda-for-Alacritty">Panda</a></summary>
+<p>
+
+```yaml
+# Colors (Panda)
+colors:
+  primary:
+    background: '#292A2B'
+    foreground: '#E6E6E6'
+
+  normal:
+    black:   '#292A2B'
+    red:     '#FF2C6D'
+    green:   '#19f9d8'
+    yellow:  '#FFB86C'
+    blue:    '#45A9F9'
+    magenta: '#FF75B5'
+    cyan:    '#67d3c2'
+    orange:  '#B084EB'
+    white:   '#E6E6E6'
+  bright:
+    black:   '#292A2B'
+    red:     '#FF2C6D'
+    green:   '#19f9d8'
+    yellow:  '#ffcc95'
+    blue:    '#6FC1FF'
+    magenta: '#FF9AC1'
+    cyan:    '#67d3c2'
+    white:   '#ffffff'
 ```
 </p></details>
 
@@ -1538,6 +1562,40 @@ colors:
 ```
 </p></details>
 
+<details><summary><a href="https://github.com/pop-os/gtk-theme">Pop!_OS</a></summary>
+<p>
+
+```yaml
+colors:
+  # Default colors
+  primary:
+    background: '#333333'
+    foreground: '#F2F2F2'
+
+  # Normal colors
+  normal:
+    black:   '#333333'
+    red:     '#CC0000'
+    green:   '#4E9A06'
+    yellow:  '#C4A000'
+    blue:    '#3465A4'
+    magenta: '#75507B'
+    cyan:    '#06989A'
+    white:   '#D3D7CF'
+
+  # Bright colors
+  bright:
+    black:   '#88807C'
+    red:     '#F15D22'
+    green:   '#73C48F'
+    yellow:  '#FFCE51'
+    blue:    '#48B9C7'
+    magenta: '#AD7FA8'
+    cyan:    '#34E2E2'
+    white:   '#EEEEEC'
+```
+</p></details>
+
 <details><summary><a href="https://github.com/nightsense/seabird">Seabird</a></summary>
 <p>
 
@@ -1606,10 +1664,6 @@ colors:
     cyan:    '#87d7d7'
     white:   '#e4e4e4'
 ```
-</p></details>
-
-<details><summary><a href="https://github.com/junegunn/seoul256.vim">Seoul256-light</a></summary>
-<p>
 
 ```yaml
 # Colors (Seoul256-light)
@@ -1790,7 +1844,41 @@ colors:
 ```
 </p></details>
 
-<details><summary><a href="https://github.com/arzg/vim-substrata">substrata</a></summary>
+<details><summary>Spacemacs light</summary>
+<p>
+
+```yaml
+colors:
+  primary:
+    foreground: '#64526F'
+    background: '#FAF7EE'
+
+  cursor:
+    cursor:     '#64526F'
+    text:       '#FAF7EE'
+  normal:
+    black:      '#FAF7EE'
+    red:        '#DF201C'
+    green:      '#29A0AD'
+    yellow:     '#DB742E'
+    blue:       '#3980C2'
+    magenta:    '#2C9473'
+    cyan:       '#6B3062'
+    white:      '#64526F'
+
+  bright:
+    black:      '#9F93A1'
+    red:        '#DF201C'
+    green:      '#29A0AD'
+    yellow:     '#DB742E'
+    blue:       '#3980C2'
+    magenta:    '#2C9473'
+    cyan:       '#6B3062'
+    white:      '#64526F'
+```
+</p></details>
+
+<details><summary><a href="https://github.com/arzg/vim-substrata">Substrata</a></summary>
 <p>
 
 ```yaml
@@ -2133,6 +2221,42 @@ colors:
 ```
 </p></details>
 
+<details><summary>Visual Studio Code Terminal</summary>
+<p>
+
+```yaml
+# VSCode's integrated terminal default colors
+# Primary and dimmed colors needed
+
+colors:
+  # Default colors
+  primary:
+    background: '#1e1e1e' #Background from Dark Theme
+
+  # Normal colors
+  normal:
+    black:   '#000000'
+    red:     '#cd3131'
+    green:   '#0dbc79'
+    yellow:  '#e5e510'
+    blue:    '#2472c8'
+    magenta: '#bc3fbc'
+    cyan:    '#11a8cd'
+    white:   '#e5e5e5'
+
+  # Bright colors
+  bright:
+    black:   '#666666'
+    red:     '#f14c4c'
+    green:   '#23d18b'
+    yellow:  '#f5f543'
+    blue:    '#3b8eea'
+    magenta: '#d670d6'
+    cyan:    '#29b8db'
+    white:   '#e5e5e5'
+```
+</p></details>
+
 <details><summary><a href="https://github.com/djoyner/iTerm2-wombat">Wombat</a></summary>
 <p>
 
@@ -2202,142 +2326,6 @@ colors:
 ```
 </p></details>
 
-<details><summary><a href="https://github.com/pop-os/gtk-theme">Pop!_OS</a></summary>
-<p>
-
-```yaml
-colors:
-  # Default colors
-  primary:
-    background: '#333333'
-    foreground: '#F2F2F2'
-
-  # Normal colors
-  normal:
-    black:   '#333333'
-    red:     '#CC0000'
-    green:   '#4E9A06'
-    yellow:  '#C4A000'
-    blue:    '#3465A4'
-    magenta: '#75507B'
-    cyan:    '#06989A'
-    white:   '#D3D7CF'
-
-  # Bright colors
-  bright:
-    black:   '#88807C'
-    red:     '#F15D22'
-    green:   '#73C48F'
-    yellow:  '#FFCE51'
-    blue:    '#48B9C7'
-    magenta: '#AD7FA8'
-    cyan:    '#34E2E2'
-    white:   '#EEEEEC'
-```
-</p></details>
-
-<details><summary><a href="https://github.com/SuddenGunter/Panda-for-Alacritty">Panda</a></summary>
-<p>
-
-```yaml
-# Colors (Panda)
-colors:
-  primary:
-    background: '#292A2B'
-    foreground: '#E6E6E6'
-
-  normal:
-    black:   '#292A2B'
-    red:     '#FF2C6D'
-    green:   '#19f9d8'
-    yellow:  '#FFB86C'
-    blue:    '#45A9F9'
-    magenta: '#FF75B5'
-    cyan:    '#67d3c2'
-    orange:  '#B084EB'
-    white:   '#E6E6E6'
-  bright:
-    black:   '#292A2B'
-    red:     '#FF2C6D'
-    green:   '#19f9d8'
-    yellow:  '#ffcc95'
-    blue:    '#6FC1FF'
-    magenta: '#FF9AC1'
-    cyan:    '#67d3c2'
-    white:   '#ffffff'
-```
-</p></details>
-
-<details><summary>Spacemacs light</summary>
-<p>
-
-```yaml
-colors:
-  primary:
-    foreground: '#64526F'
-    background: '#FAF7EE'
-
-  cursor:
-    cursor:     '#64526F'
-    text:       '#FAF7EE'
-  normal:
-    black:      '#FAF7EE'
-    red:        '#DF201C'
-    green:      '#29A0AD'
-    yellow:     '#DB742E'
-    blue:       '#3980C2'
-    magenta:    '#2C9473'
-    cyan:       '#6B3062'
-    white:      '#64526F'
-
-  bright:
-    black:      '#9F93A1'
-    red:        '#DF201C'
-    green:      '#29A0AD'
-    yellow:     '#DB742E'
-    blue:       '#3980C2'
-    magenta:    '#2C9473'
-    cyan:       '#6B3062'
-    white:      '#64526F'
-```
-</p></details>
-
-<details><summary>Visual Studio Code Terminal</summary>
-<p>
-
-```yaml
-# VSCode's integrated terminal default colors
-# Primary and dimmed colors needed
-
-colors:
-  # Default colors
-  primary:
-    background: '#1e1e1e' #Background from Dark Theme
-
-  # Normal colors
-  normal:
-    black:   '#000000'
-    red:     '#cd3131'
-    green:   '#0dbc79'
-    yellow:  '#e5e510'
-    blue:    '#2472c8'
-    magenta: '#bc3fbc'
-    cyan:    '#11a8cd'
-    white:   '#e5e5e5'
-
-  # Bright colors
-  bright:
-    black:   '#666666'
-    red:     '#f14c4c'
-    green:   '#23d18b'
-    yellow:  '#f5f543'
-    blue:    '#3b8eea'
-    magenta: '#d670d6'
-    cyan:    '#29b8db'
-    white:   '#e5e5e5'
-```
-</p></details>
-
 <details><summary><a href="https://github.com/jnurmine/Zenburn">Zenburn</a></summary>
 <p>
 
@@ -2349,14 +2337,14 @@ colors:
   primary:
     background: '#333333'
     foreground: '#ffffff'
-      
+
     bright_foreground: '#ffffff'
     bright_background: '#555555'
-      
+
   cursor:
     text:    '#000000'
     cursor:  '#00ff00'
-      
+
   normal:
     black:   '#4d4d4d'
     red:     '#bb0000'
@@ -2366,7 +2354,7 @@ colors:
     magenta: '#ffdead'
     cyan:    '#ffa0a0'
     white:   '#f5deb3'
-      
+
   bright:
     black:   '#555555'
     red:     '#ff5555'
