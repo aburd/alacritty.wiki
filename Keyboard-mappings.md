@@ -1,6 +1,6 @@
 ## Syntax documentation
 
-While this includes some helpful examples and tips for changing keyboard mappings in Alacritty, the full syntax is documented in [the default configuration file](https://github.com/jwilm/alacritty/blob/dea7a0890a724c50bc5767039f45a2e3d071ee1c/alacritty.yml#L417-L638).
+While this includes some helpful examples and tips for changing keyboard mappings in Alacritty, the full syntax is documented in [the default configuration file](https://github.com/alacritty/alacritty/blob/master/alacritty.yml).
 
 ## How to create a mapping
 
