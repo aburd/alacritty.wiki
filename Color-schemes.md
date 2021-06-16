@@ -590,9 +590,9 @@ colors:
     # hard contrast background - '#1d2021'
     background:        &gruvbox_dark_bg '#282828'
     # soft contrast background - '#32302f'
-    foreground:        '#fbf1c7'
-    bright_foreground: '#f9f5d7'
-    dim_foreground:    '#f2e5bc'
+    foreground:        '#ebdbb2'
+    bright_foreground: '#fbf1c7'
+    dim_foreground:    '#a89984'
   cursor:
     text:   CellBackground
     cursor: CellForeground
