@@ -483,6 +483,37 @@ colors:
 ```
 </p></details>
 
+<details><summary>Github</summary>
+<p>
+
+```yaml
+# The 'Dark dimmed' colorscheme from Github.
+colors:
+  primary:
+    background: '#2d333b'
+    foreground: '#adbac7'
+  normal:
+    black:   '#2d333b'
+    red:     '#f47067'
+    green:   '#8ddb8c'
+    yellow:  '#f69d50'
+    blue:    '#6cb6ff'
+    magenta: '#dcbdfb'
+    cyan:    '#96d0ff'
+    white:   '#adbac7'
+  bright:
+    black:   '#768390'
+    red:     '#f47067'
+    green:   '#8ddb8c'
+    yellow:  '#f69d50'
+    blue:    '#6cb6ff'
+    magenta: '#dcbdfb'
+    cyan:    '#96d0ff'
+    white:   '#adbac7'
+```
+</p>
+</details>
+
 <details><summary><a href="https://github.com/leifmetcalf/alacritty-gnome-theme/tree/master">GNOME</a></summary>
 <p>
 
