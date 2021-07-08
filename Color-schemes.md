@@ -1496,7 +1496,7 @@ colors:
 ```
 </p></details>
 
-<details><summary>Paper Colors</summary>
+<details><summary><a href="https://github.com/thuanpham2311/dotfiles/blob/master/alacritty/alacritty-light.yml">Paper Colors</a></summary>
 <p>
 
 ```yaml
