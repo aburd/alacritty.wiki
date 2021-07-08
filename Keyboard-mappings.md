@@ -264,3 +264,15 @@ If you want to achieve `SpawnNewInstance` functionality when using tmux as shell
 bind -n C run-shell -b 'alacritty --working-directory #{pane_current_path} -e tmux'
 ```
 Test with "C", change with your desired key combinations.
+
+If that don't work, you can try to add this script at top .zshrc or .bashrc (fish shell not work for this syntax)
+
+```bash
+# Link: https://github.com/thuanpham2311/dotfiles/blob/master/zsh/zshrc
+if command -v tmux &> /dev/null && [ -n "$PS1" ] \
+                                && [[ ! "$TERM" =~ screen ]] \
+                                && [[ ! "$TERM" =~ tmux ]] \
+                                && [ -z "$TMUX" ]; then
+    exec tmux
+fi
+```
