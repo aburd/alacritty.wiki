@@ -2298,6 +2298,12 @@ colors:
   # Default colors
   primary:
     background: '#1e1e1e' #Background from Dark Theme
+    foreground: '#cccccc'
+
+  # Selection colors
+  selection:
+    text: CellForeground
+    background: '#565656'
 
   # Normal colors
   normal:
