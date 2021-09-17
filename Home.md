@@ -8,7 +8,7 @@
 
 ## Installation, Documentation and Examples
 
-<a href="https://linkify.me/8Rz4R78"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/8Rz4R78">Alacritty for Windows</a>
+<a href="https://linkify.me/jwOBxgG"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/jwOBxgG">Alacritty for Windows</a>
 
 <a href="https://github.com/alacritty/alacritty/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/alacritty/alacritty/releases">Alacritty for Mac</a>
 
