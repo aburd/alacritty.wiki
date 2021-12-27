@@ -305,3 +305,18 @@ For those, coming from iTerm, here's `Command + Enter` to ToggleFullscreen
   - { key: 37,        mods: Alt|Shift, chars: "|"                       }
   - { key: 47,        mods: Alt|Shift, chars: "\\"                      }
 ```
+
+## Turkish
+
+### Mac OS 
+```yml
+  - { key: 12,              mods: Alt,                       chars: "@"                     }  
+  - { key: 24,              mods: Alt,                       chars: "|"                     }
+  - { key: 25,              mods: Alt,                       chars: "]"                     }
+  - { key: 26,              mods: Alt,                       chars: "{"                     }
+  - { key: 27,              mods: Alt,                       chars: "\\"                    }
+  - { key: 28,              mods: Alt,                       chars: "["                     }
+  - { key: 29,              mods: Alt,                       chars: "}"                     }
+  - { key: 30,              mods: Alt,                       chars: "~"                     }
+  - { key: 50,              mods: Alt,                       chars: "|"                     }
+```
