@@ -312,6 +312,7 @@ For those, coming from iTerm, here's `Command + Enter` to ToggleFullscreen
 ### Mac OS 
 ```yml
   - { key: 12,              mods: Alt,                       chars: "@"                     }  
+  - { key: 21,              mods: Alt,                       chars: "$"                     }
   - { key: 24,              mods: Alt,                       chars: "|"                     }
   - { key: 25,              mods: Alt,                       chars: "]"                     }
   - { key: 26,              mods: Alt,                       chars: "{"                     }
