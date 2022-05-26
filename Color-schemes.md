@@ -1594,7 +1594,7 @@ colors:
 <p>
 
 ```yaml
-  colors:
+colors:
   primary:
     background: "#eeeeee"
     foreground: "#444444"
