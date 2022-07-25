@@ -251,17 +251,13 @@ For those, coming from iTerm, here's `Command + Enter` to ToggleFullscreen
 ## French (fr_FR)
 ### Mac OS 
 ```yml
-  - { key: Equals,    mods: Command,    action: DecreaseFontSize              }
-  - { key: Slash,     mods: Command,    action: IncreaseFontSize              }
-  - { key: A,         mods: Command,    action: Quit                          }
-  - { key: Z,         mods: Command,    action: Quit                          }
-  - { key: L,         mods: Alt|Shift,  chars: "|"                            }
-  - { key: Key5,      mods: Alt,        chars: "{"                            }
-  - { key: Minus,     mods: Alt,        chars: "}"                            }
-  - { key: Key5,      mods: Alt|Shift,  chars: "["                            }
-  - { key: Minus,     mods: Alt|Shift,  chars: "]"                            }
-  - { key: N,         mods: Alt,        chars: "~"                            }
-  - { key: Period,    mods: Alt|Shift,  chars: "\\"                           }
+  - { key: 37, mods: Alt|Shift, chars: "|" }
+  - { key: 23, mods: Alt, chars: "{" }
+  - { key: 23, mods: Alt|Shift, chars: "[" }
+  - { key: 27, mods: Alt, chars: "}" }
+  - { key: 27, mods: Alt|Shift, chars: "]" }
+  - { key: N, mods: Alt, chars: "~" }
+  - { key: 47, mods: Alt|Shift, chars: "\\" }
 ```
 ### Mac OS / French - PC
 ```yml
