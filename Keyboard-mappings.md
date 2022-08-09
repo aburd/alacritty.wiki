@@ -26,6 +26,8 @@
       * [Mac OS](#mac-os-7)
    * [Belgian](#belgian)
       * [Mac OS](#mac-os-8)
+   * [Turkish](#turkish)
+      * [Mac OS](#mac-os-9)
 
 ## Syntax documentation
 
