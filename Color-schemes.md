@@ -731,6 +731,7 @@ colors:
     cyan:    '#427b58'
     white:   '#928374'
   indexed_colors:
+    - { index:  30, color: '#458588' }
     - { index:  66, color: '#a89984' }
     - { index:  72, color: '#689d6a' }
     - { index: 106, color: '#98971a' }
