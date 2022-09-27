@@ -20,14 +20,16 @@
    * [Swedish (sv_SE)](#swedish-sv_se)
       * [Mac OS](#mac-os-5)
       * [Windows](#windows-1)
-   * [French (fr_FR)](#french-fr_fr)
+   * [Danish (da_DK)](#danish-da_dk)
       * [Mac OS](#mac-os-6)
-   * [Canadian French (fr_CA)](#french-fr_ca)
+   * [French (fr_FR)](#french-fr_fr)
       * [Mac OS](#mac-os-7)
-   * [Belgian](#belgian)
+   * [Canadian French (fr_CA)](#french-fr_ca)
       * [Mac OS](#mac-os-8)
-   * [Turkish](#turkish)
+   * [Belgian](#belgian)
       * [Mac OS](#mac-os-9)
+   * [Turkish](#turkish)
+      * [Mac OS](#mac-os-10)
 
 ## Syntax documentation
 
@@ -250,6 +252,38 @@ For those, coming from iTerm, here's `Command + Enter` to ToggleFullscreen
   - { key: Key0,      mods: Control|Alt,  chars: "\x7D"                  }
   - { key: Equals,    mods: Control|Alt,  chars: "\x5C"                  }
 ```
+
+## Danish (da_DK)
+### Mac OS
+```yml
+  - { key: 10,  mods: Alt,        chars: ""    } # alt+dollar
+  - { key: 18,  mods: Alt,        chars: "\xA1" } # alt+1
+  - { key: 19,  mods: Alt,        chars: "“"    } # alt+2
+  - { key: 20,  mods: Alt,        chars: "\xA7" } # alt+3
+  - { key: 21,  mods: Alt,        chars: "\xA3" } # alt+4
+  - { key: 23,  mods: Alt,        chars: "∞"    } # alt+5
+  - { key: 22,  mods: Alt,        chars: "™"    } # alt+6
+  - { key: 26,  mods: Alt,        chars: "\xB6" } # alt+7
+  - { key: 28,  mods: Alt,        chars: "\x5B" } # alt+8
+  - { key: 25,  mods: Alt,        chars: "\x5D" } # alt+9
+  - { key: 24,  mods: Alt,        chars: "\x27" } # alt+´
+  - { key: 42,  mods: Alt,        chars: "\x40" } # alt+' (gives @)
+  - { key: 34,  mods: Alt,        chars: "\x7C" } # alt+i
+  
+  - { key: 10,  mods: Alt|Shift,  chars: "\x27" } # alt+shift+dollar
+  - { key: 18,  mods: Alt|Shift,  chars: "\xAF" } # alt+shift+1
+  - { key: 19,  mods: Alt|Shift,  chars: "”"    } # alt+shift+2
+  - { key: 20,  mods: Alt|Shift,  chars: "\x24" } # alt+shift+3
+  - { key: 21,  mods: Alt|Shift,  chars: "\xA2" } # alt+shift+4
+  - { key: 23,  mods: Alt|Shift,  chars: "‰"    } # alt+shift+5
+  - { key: 22,  mods: Alt|Shift,  chars: "\x98" } # alt+shift+6
+  - { key: 26,  mods: Alt|Shift,  chars: "\x2F" } # alt+shift+7
+  - { key: 28,  mods: Alt|Shift,  chars: "\x7B" } # alt+shift+8
+  - { key: 25,  mods: Alt|Shift,  chars: "\x7D" } # alt+shift+9
+  - { key: 30,  mods: Alt|Shift,  chars: "\x5E" } # alt+shift+^
+  - { key: 49,  mods: Alt|Shift,  chars: "\xBA" } # alt+shift+'
+```
+
 ## French (fr_FR)
 ### Mac OS 
 ```yml
