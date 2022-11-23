@@ -131,6 +131,38 @@ colors:
 ```
 </p></details>
 
+```yaml
+# Colors (Ayu Light)
+colors:
+  # Default colors
+  primary:
+    background: '#FBFBFB'
+    foreground: '#6E7A86'
+
+  # Normal colors
+  normal:
+    black:  	'#000000'
+    red:    	'#FF4C41'
+    green:  	'#96BC00'
+    yellow: 	'#F67A1C'
+    blue:   	'#4EB5E0'
+    magenta:  	'#F5878A'
+    cyan:     	'#5AC8A9'
+    white:    	'#FEFFFF'
+
+  # Bright colors
+  bright:
+    black:  	'#414141'
+    red:    	'#FF7C77'
+    green:  	'#C3E63F'
+    yellow: 	'#FFB35B'
+    blue:   	'#82DFFF'
+    magenta:  	'#FFb4B8'
+    cyan:   	'#8DF1D4'
+    white:  	'#FFFFFF'
+```
+</p></details>
+
 <details><summary><a href="https://github.com/ayu-theme/ayu-colors">Ayu Mirage</a></summary>
 <p>
 
