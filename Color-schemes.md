@@ -131,38 +131,6 @@ colors:
 ```
 </p></details>
 
-```yaml
-# Colors (Ayu Light)
-colors:
-  # Default colors
-  primary:
-    background: '#FBFBFB'
-    foreground: '#6E7A86'
-
-  # Normal colors
-  normal:
-    black:  	'#000000'
-    red:    	'#FF4C41'
-    green:  	'#96BC00'
-    yellow: 	'#F67A1C'
-    blue:   	'#4EB5E0'
-    magenta:  	'#F5878A'
-    cyan:     	'#5AC8A9'
-    white:    	'#FEFFFF'
-
-  # Bright colors
-  bright:
-    black:  	'#414141'
-    red:    	'#FF7C77'
-    green:  	'#C3E63F'
-    yellow: 	'#FFB35B'
-    blue:   	'#82DFFF'
-    magenta:  	'#FFb4B8'
-    cyan:   	'#8DF1D4'
-    white:  	'#FFFFFF'
-```
-</p></details>
-
 <details><summary><a href="https://github.com/ayu-theme/ayu-colors">Ayu Mirage</a></summary>
 <p>
 
@@ -195,6 +163,42 @@ colors:
     magenta: '#FFEE99'
     cyan: '#95E6CB'
     white: '#FFFFFF'
+```
+</p></details>
+
+<details><summary><a href="https://github.com/ayu-theme/ayu-colors">Ayu Light</a></summary>
+<p>
+
+```yaml
+# Colors (Ayu Light)
+colors:
+  # Default colors
+  primary:
+    background: '#202734'
+    foreground: '#CBCCC6'
+
+  # Normal colors
+  normal:
+    black: '#191E2A'
+    red: '#FF3333'
+    green: '#BAE67E'
+    yellow: '#FFA759'
+    blue: '#73D0FF'
+    magenta: '#FFD580'
+    cyan: '#95E6CB'
+    white: '#C7C7C7'
+
+  # Bright colors
+  bright:
+    black: '#686868'
+    red: '#F27983'
+    green: '#A6CC70'
+    yellow: '#FFCC66'
+    blue: '#5CCFE6'
+    magenta: '#FFEE99'
+    cyan: '#95E6CB'
+    white: '#FFFFFF'
+
 ```
 </p></details>
 
