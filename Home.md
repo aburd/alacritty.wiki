@@ -65,6 +65,8 @@ following locations:
 3. `$HOME/.config/alacritty/alacritty.yml`
 4. `$HOME/.alacritty.yml`
 
+An example of an `alacritty.yml` configuration file can be found [here](https://github.com/alacritty/alacritty/blob/master/alacritty.yml).
+
 ### Windows
 
 On Windows, the config file should be located at:
