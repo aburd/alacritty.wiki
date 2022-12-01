@@ -45,7 +45,7 @@ Prebuilt binaries for macOS and Windows can also be downloaded from the
 [GitHub releases page](https://github.com/alacritty/alacritty/releases).
 
 For everyone else, the detailed instructions to install Alacritty can be found
-[here](INSTALL.md).
+[here](https://github.com/alacritty/alacritty/blob/master/INSTALL.md).
 
 ### Requirements
 
