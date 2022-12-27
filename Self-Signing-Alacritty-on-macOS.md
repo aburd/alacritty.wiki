@@ -12,3 +12,24 @@ On macOS you might find that Alacritty causes popups asking for directory permis
 6. Run the command `sudo codesign -fs Alacritty /Applications/Alacritty.app`
 
 Note: In step 6 you must reference the `Name` you gave your certificate as the argument to `-fs`. ie. if you named your certificate "BartSimpson" your command would be `sudo codesign -fs BartSimpson /Applications/Alacritty.app`.
+
+
+## Workaround if code signing is not working
+
+In `System Settings > Privacy & Security > Developer Tools` enable Terminal. Now you should be able to launch alacritty from the Terminal.
+
+Open Automator, create new Application and paste the AppleScript in a "Run Applescript" block. Save as _AlacrittyLauncher.app_ in your Applications folder. You can find it now in the Launchpad and Spotlight search, and you can drag it into your dock.
+
+```applescript
+on run {input, parameters}
+	set killterm to application "Terminal" is not running
+	
+	tell Application "Terminal" to do script "alacritty&disown;exit"
+	
+	if killterm then
+		tell Application "Terminal" to do script "sleep 1&&killall -HUP Terminal"
+	end if
+	
+	return input
+end run
+```
