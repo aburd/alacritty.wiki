@@ -1,5 +1,5 @@
 # Color Schemes
 
-Available colorschemes in an appropriate format for Alacritty can be found in the [alacritty-themes] repository.
+Available colorschemes in an appropriate format for Alacritty can be found in the [alacritty-theme] repository.
 
-[alacritty-themes]: https://github.com/alacritty/alacritty-themes
+[alacritty-themes]: https://github.com/alacritty/alacritty-theme
