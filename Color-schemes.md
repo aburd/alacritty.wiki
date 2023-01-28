@@ -2,4 +2,4 @@
 
 Available colorschemes in an appropriate format for Alacritty can be found in the [alacritty-theme] repository.
 
-[alacritty-themes]: https://github.com/alacritty/alacritty-theme
+[alacritty-theme]: https://github.com/alacritty/alacritty-theme
