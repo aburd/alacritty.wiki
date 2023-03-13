@@ -13,6 +13,13 @@ On macOS you might find that Alacritty causes popups asking for directory permis
 
 Note: In step 6 you must reference the `Name` you gave your certificate as the argument to `-fs`. ie. if you named your certificate "BartSimpson" your command would be `sudo codesign -fs BartSimpson /Applications/Alacritty.app`.
 
+## Removing the apple.quarantine attribute
+
+You may need to also remove the apple.quarantine attribute to prevent MacOS prompting you about malicious software:
+
+```
+xattr -d com.apple.quarantine /Applications/Alacritty.app
+```
 
 ## Workaround if code signing is not working
 
@@ -23,13 +30,13 @@ Open Automator, create new Application and paste the AppleScript in a "Run Apple
 ```applescript
 on run {input, parameters}
 	set killterm to application "Terminal" is not running
-	
+
 	tell Application "Terminal" to do script "alacritty&disown;exit"
-	
+
 	if killterm then
 		tell Application "Terminal" to do script "sleep 1&&killall -HUP Terminal"
 	end if
-	
+
 	return input
 end run
 ```
